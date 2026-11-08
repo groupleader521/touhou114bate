@@ -1,0 +1,47 @@
+add_namespace = touhou_japan_conflict
+country_event = {
+ id = touhou_japan_conflict.1
+ title = touhou_japan_conflict.1.t
+ desc = touhou_japan_conflict.1.d
+ picture = GFX_report_event_japan_army_mountainside
+ is_triggered_only = yes
+ option = { name = touhou_japan_conflict.1.a }
+}
+country_event = {
+ id = touhou_japan_conflict.2
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { has_country_flag = touhou_japan_invasion_scheduled NOT = { has_country_flag = touhou_japan_invasion_resolved } }
+   set_country_flag = touhou_japan_invasion_resolved
+   clr_country_flag = touhou_japan_invasion_preparation
+   remove_decision = touhou_japan_invasion_countdown
+   if = {
+    limit = { exists = yes has_capitulated = no JAP = { exists = yes has_capitulated = no } NOT = { has_war_with = JAP } }
+    # End only the relationship that prevents this specific war.
+    if = { limit = { is_in_faction_with = JAP }
+     if = { limit = { is_faction_leader = yes } remove_from_faction = JAP }
+     else = { faction_leader = { remove_from_faction = ROOT } }
+    }
+    if = { limit = { is_subject_of = JAP } JAP = { set_autonomy = { target = ROOT autonomy_state = autonomy_free } } }
+    if = { limit = { JAP = { is_subject_of = ROOT } } set_autonomy = { target = JAP autonomy_state = autonomy_free } }
+    diplomatic_relation = { country = JAP relation = non_aggression_pact active = no }
+    JAP = {
+     set_country_flag = touhou_japan_invasion_launched
+     touhou_japan_lunatic_bonus_effect = yes
+     declare_war_on = { target = ROOT type = annex_everything }
+    }
+    country_event = { id = touhou_japan_conflict.3 }
+   }
+  }
+ }
+}
+country_event = {
+ id = touhou_japan_conflict.3
+ title = touhou_japan_conflict.3.t
+ desc = touhou_japan_conflict.3.d
+ picture = GFX_report_event_japan_army_mountainside
+ is_triggered_only = yes
+ option = { name = touhou_japan_conflict.3.a }
+}

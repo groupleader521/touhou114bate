@@ -1,0 +1,15 @@
+[
+  {
+    "id": "touhou_unfamiliar_equipment",
+    "source": "gfx/interface/ideas/source/touhou_unfamiliar_equipment.png",
+    "texture": "gfx/interface/ideas/touhou_unfamiliar_equipment.dds",
+    "size": [
+      60,
+      68
+    ],
+    "sourceSha256": "d7fc1ac63cb5950f980ca0b2e5e1a56964fd9d318c4dd01f0eca866d94831879",
+    "textureSha256": "428650be64a3b1676391bf14c655fd69643aa33dc01a5e3b3087b60959b6bf82",
+    "alphaAndDDSRoundtrip": true,
+    "engineTested": false
+  }
+]

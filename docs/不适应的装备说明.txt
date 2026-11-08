@@ -1,0 +1,23 @@
+不适应的装备：幻想乡开局民族精神
+================================
+
+原有 16 个幻想乡国家在 on_startup 国家遍历中获得此精神，MKI、KTL 和原版国家不在授予名单内。独立初始化标记保证重复调用不叠加，后续移除后也不会因再次调用而补回。不添加每日检查，不改变现有国策或改革逻辑。
+
+新增效果：陆军攻击 -20%，陆军防御 -20%，全部装备可靠性 -15%。
+陆军攻防使用国家 modifier；可靠性使用原版 equipment_groups 文档支持的 equipment_bonus，并设置 instant = yes。单一分组包含当前游戏和模组的装备原型及生成角色原型，覆盖普通装备、专属型号、设计器装备及其角色类型；不把 reliability_factor 填入不支持该字段的国家 modifier。
+
+此精神是新增惩罚，会与原有“幻想乡军队”等理念叠加。统一国策树现已增加“装备适应与制式化”分支，保留 10 项国策，其中 4 个关键节点各消除初始惩罚的四分之一，另外 6 项将训练、维修、生产和作战收益合并到同一装备精神，最后升级为正面的“幻想乡制式武装”。始终只保留一个精神图标，不另建奖励 buff。具体前置、阶段名称和数值见 docs/装备适应国策说明.md；五大改革及一键统一不直接移除这项惩罚。
+
+开局脚本、精神定义、分组、图标和三语本地化均使用独立文件，避开军事迁移工具的现有受管文件。游戏升级或装备原型变化后重跑生成和检查工具。旧存档是否触发 on_startup 取决于引擎加载路径，本次不提供旧存档强制迁移；按新开局验收。
+
+维护命令（模组根目录）：
+node tools/equipment_adaptation.cjs
+python tools/prepare_national_spirit_art.py
+node tools/check_equipment_adaptation.cjs
+
+以上命令只维护原始开局精神。后续阶段与国策由 docs/focus_trees/new_gensokyo.json 管理，使用 tools/author_equipment_focus.cjs 修改配方后，再依次运行 focus_tree.cjs validate、preview、build、apply；不要直接修改其生成文件。
+
+生图采用现有 fantasy_army、fantasy_industry、fantasy_research 作为风格依据：低饱和深青绿、旧木色与金属色，手绘军备质感，深轮廓及东方符札元素。生成原图保留于 gfx/interface/ideas/source/，转换为 60×68 透明 RGBA 真正 DDS；生成配方和哈希记录位于 docs/national_spirit_art/。
+预览及验证报告：F:/Hoi4/touhou/docs/national_spirit_art/。
+
+静态验证涵盖国家隔离、重复初始化、全部已加载装备定义的分组覆盖、生成角色原型、精确数值、三语 BOM 本地化、DDS 尺寸和哈希。图标转换另校验透明通道与 DDS 解码像素一致。本次未执行游戏引擎与战斗实测。

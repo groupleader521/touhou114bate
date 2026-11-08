@@ -1,0 +1,5 @@
+# Merge earlier stage and bonus spirits using the existing completion flags.
+on_actions = { on_startup = { effect = { every_country = {
+ limit = { has_country_flag = touhou_equipment_adaptation_progressed }
+ touhou_sync_equipment_adaptation_effect = yes
+} } } }

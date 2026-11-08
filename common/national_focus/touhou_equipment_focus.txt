@@ -1,0 +1,201 @@
+
+shared_focus = {
+	id = touhou_equipment_assessment
+	icon = GFX_goal_generic_army_doctrines
+	cost = 5
+	x = 3
+	y = 0
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_assessment_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_assessment_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_manuals
+	icon = GFX_goal_generic_small_arms
+	cost = 5
+	x = 2
+	y = 1
+	prerequisite = { focus = touhou_equipment_assessment }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_manuals_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_manuals_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_workshops
+	icon = GFX_goal_generic_production
+	cost = 5
+	x = 4
+	y = 1
+	prerequisite = { focus = touhou_equipment_assessment }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_workshops_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_workshops_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_live_fire
+	icon = GFX_goal_generic_army_artillery
+	cost = 5
+	x = 2
+	y = 2
+	prerequisite = { focus = touhou_equipment_manuals }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_live_fire_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_live_fire_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_standard_parts
+	icon = GFX_goal_generic_construct_mil_factory
+	cost = 5
+	x = 4
+	y = 2
+	prerequisite = { focus = touhou_equipment_workshops }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_standard_parts_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_standard_parts_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_acceptance
+	icon = GFX_goal_generic_production2
+	cost = 5
+	x = 3
+	y = 3
+	prerequisite = { focus = touhou_equipment_live_fire }
+	prerequisite = { focus = touhou_equipment_standard_parts }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_acceptance_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_acceptance_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_maneuvers
+	icon = GFX_goal_generic_military_sphere
+	cost = 5
+	x = 2
+	y = 4
+	prerequisite = { focus = touhou_equipment_acceptance }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_maneuvers_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_maneuvers_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_field_service
+	icon = GFX_goal_generic_production
+	cost = 5
+	x = 4
+	y = 4
+	prerequisite = { focus = touhou_equipment_acceptance }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_field_service_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_field_service_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_army_trials
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 3
+	y = 5
+	prerequisite = { focus = touhou_equipment_maneuvers }
+	prerequisite = { focus = touhou_equipment_field_service }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_army_trials_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_army_trials_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}
+
+shared_focus = {
+	id = touhou_equipment_standard_armament
+	icon = GFX_goal_generic_military_sphere
+	cost = 10
+	x = 3
+	y = 6
+	prerequisite = { focus = touhou_equipment_army_trials }
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 }
+	completion_reward = {
+	 custom_effect_tooltip = touhou_equipment_standard_armament_reward_tt
+	 hidden_effect = {
+	  set_country_flag = touhou_equipment_standard_armament_done
+	  set_country_flag = touhou_equipment_adaptation_progressed
+	  set_country_flag = touhou_equipment_adaptation_initialized
+	  touhou_sync_equipment_adaptation_effect = yes
+	 }
+	}
+}

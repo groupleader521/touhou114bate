@@ -1,0 +1,227 @@
+# Country scope: schedule from unification, never from a popup option.
+touhou_start_japan_invasion_countdown_effect = {
+ if = {
+  limit = {
+   touhou_is_original_gensokyo_country = yes
+   OR = { has_country_flag = touhou_all_country_unify_for_country has_focus_tree = touhou_TOUHOU_focus }
+   NOT = { has_country_flag = touhou_japan_invasion_scheduled }
+   JAP = { exists = yes has_capitulated = no }
+   NOT = { has_war_with = JAP }
+  }
+  set_country_flag = touhou_japan_invasion_scheduled
+  set_country_flag = { flag = touhou_japan_invasion_preparation days = 180 }
+  country_event = { id = touhou_japan_conflict.2 days = 180 }
+  country_event = { id = touhou_japan_conflict.1 }
+ }
+ touhou_show_japan_invasion_mission_effect = yes
+}
+
+# Create the visible timer once, including saves with the original event already queued.
+touhou_show_japan_invasion_mission_effect = {
+ if = {
+  limit = {
+   touhou_is_original_gensokyo_country = yes
+   has_country_flag = touhou_japan_invasion_scheduled
+   NOT = { has_country_flag = touhou_japan_invasion_resolved }
+   NOT = { has_country_flag = touhou_japan_invasion_mission_initialized }
+   NOT = { has_active_mission = touhou_japan_invasion_countdown }
+  }
+  set_country_flag = touhou_japan_invasion_mission_initialized
+  if = {
+   limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 179 } }
+   country_event = { id = touhou_japan_conflict.2 }
+  }
+  else = {
+   activate_mission = touhou_japan_invasion_countdown
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 0 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 1 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 2 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 3 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 4 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 5 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 6 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 7 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 8 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 9 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 10 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 11 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 12 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 13 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 14 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 15 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 16 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 17 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 18 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 19 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 20 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 21 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 22 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 23 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 24 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 25 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 26 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 27 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 28 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 29 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 30 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 31 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 32 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 33 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 34 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 35 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 36 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 37 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 38 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 39 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 40 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 41 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 42 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 43 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 44 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 45 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 46 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 47 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 48 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 49 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 50 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 51 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 52 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 53 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 54 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 55 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 56 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 57 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 58 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 59 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 60 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 61 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 62 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 63 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 64 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 65 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 66 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 67 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 68 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 69 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 70 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 71 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 72 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 73 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 74 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 75 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 76 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 77 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 78 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 79 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 80 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 81 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 82 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 83 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 84 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 85 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 86 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 87 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 88 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 89 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 90 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 91 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 92 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 93 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 94 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 95 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 96 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 97 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 98 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 99 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 100 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 101 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 102 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 103 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 104 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 105 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 106 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 107 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 108 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 109 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 110 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 111 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 112 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 113 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 114 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 115 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 116 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 117 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 118 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 119 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 120 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 121 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 122 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 123 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 124 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 125 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 126 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 127 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 128 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 129 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 130 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 131 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 132 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 133 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 134 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 135 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 136 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 137 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 138 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 139 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 140 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 141 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 142 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 143 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 144 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 145 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 146 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 147 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 148 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 149 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 150 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 151 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 152 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 153 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 154 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 155 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 156 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 157 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 158 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 159 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 160 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 161 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 162 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 163 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 164 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 165 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 166 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 167 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 168 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 169 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 170 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 171 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 172 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 173 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 174 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 175 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 176 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 177 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+   if = { limit = { has_country_flag = { flag = touhou_japan_invasion_scheduled days > 178 } } add_days_mission_timeout = { mission = touhou_japan_invasion_countdown days = -1 } }
+  }
+ }
+}
+
+# Country scope: Japan only. Preserve the optional L-difficulty bonuses.
+touhou_japan_lunatic_bonus_effect = {
+ if = {
+  limit = { has_country_flag = touhou_japan_lunatic_requested NOT = { has_country_flag = touhou_japan_lunatic_applied } }
+  set_country_flag = touhou_japan_lunatic_applied
+  add_timed_idea = { idea = touhou_invade_new_world_3 days = 730 }
+  touhou_lunatic_industry_effect = yes
+ }
+}

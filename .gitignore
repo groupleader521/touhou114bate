@@ -1,2 +1,14 @@
 
-tools
+tools/*
+!tools/hoi4_script.cjs
+!tools/focus_tree.cjs
+!tools/focus_tree_editor.cjs
+!tools/focus_tree.test.cjs
+!tools/equipment_adaptation.cjs
+!tools/prepare_national_spirit_art.py
+!tools/check_equipment_adaptation.cjs
+!tools/author_neighbor_diplomacy.cjs
+!tools/check_neighbor_diplomacy.cjs
+!tools/check_debug_unification.cjs
+!tools/author_equipment_focus.cjs
+!tools/check_equipment_focus.cjs

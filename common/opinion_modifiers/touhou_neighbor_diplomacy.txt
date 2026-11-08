@@ -1,0 +1,5 @@
+opinion_modifiers = {
+ touhou_neighbor_contact_opinion = { value = 20 months = 24 }
+ touhou_neighbor_exchange_opinion = { value = 10 months = 24 }
+ touhou_neighbor_agreement_opinion = { value = 30 months = 24 }
+}

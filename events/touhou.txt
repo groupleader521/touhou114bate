@@ -449,162 +449,13 @@ country_event = {
 	picture = GFX_report_event_american_hunger_march
 	is_triggered_only = yes
 	fire_only_once = yes
+	trigger = { NOT = { has_country_flag = touhou_unified_reform_initialized } }
 	option = {
 		name = touhou_end.4.a
 		ai_chance = {
 			base = 1
 		}
-		# Switch before optional character generation; recovery never replays reform penalties.
-		touhou_load_unified_focus_effect = yes
-		add_stability = -0.1
-		add_war_support = -0.1
-		set_variable = {
-			touhou_var_fantasy_consumer_goods_expected_value = 0.2
-		}
-		set_variable = {
-			touhou_var_fantasy_stability_weekly = -0.005
-		}
-		set_variable = {
-			touhou_var_fantasy_war_support_weekly = -0.005
-		}
-		set_variable = {
-			touhou_var_fantasy_industrial_capacity_factory = -0.2
-		}
-		set_variable = {
-			touhou_var_fantasy_training_time_army_factor = 0.2
-		}
-		set_variable = {
-			touhou_var_fantasy_conscription_factor = -0.4
-		}
-		set_variable = {
-			touhou_var_fantasy_army_org_factor = -0.25
-		}
-		set_variable = {
-			touhou_var_fantasy_production_speed_buildings_factor = -0.1
-		}
-		set_variable = {
-			touhou_var_fantasy_political_power_factor = -0.2
-		}
-		set_variable = {
-			touhou_var_fantasy_justify_war_goal_time = 1
-		}
-		set_variable = {
-			touhou_var_fantasy_army_leader_start_defense_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_army_leader_start_attack_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_army_leader_start_planning_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_army_leader_start_logistics_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_max_command_power = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_command_power_gain_mult = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_army_leader_start_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_army_attack_factor = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_army_defence_factor = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_army_strength_factor = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_navy_leader_start_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_navy_leader_start_attack_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_navy_leader_start_defense_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_navy_leader_start_coordination_level = 0
-		}
-		set_variable = {
-			touhou_var_fantasy_navy_leader_start_maneuvering_level = 0
-		}
-		if = {
-			limit = {
-				has_idea = fantasy_live
-			}
-			remove_ideas = fantasy_live
-			add_dynamic_modifier = {
-				modifier = touhou_dynamic_modifiers_fantasy_live
-			}
-		}
-		if = {
-			limit = {
-				has_idea = fantasy_live2
-			}
-			remove_ideas = fantasy_live2
-			add_dynamic_modifier = {
-				modifier = touhou_dynamic_modifiers_fantasy_live
-			}
-		}
-		if = {
-			limit = {
-				NOT = { has_country_flag = touhou_decisions_categories_option_has }
-				NOT = { has_country_flag = got_Sky_island_flag }
-				NOT = { has_character = kare_Sky_island }
-			}
-			generate_character = {
-				token_base = kare_Sky_island
-				name = Sky_island
-				portraits = {
-					army = {
-						large = "GFX_kare_leader_syk_island"
-						small = "GFX_kare_advisor_syk_island"
-					}
-					civilian = {
-						large = "GFX_kare_leader_syk_island"
-						small = "GFX_kare_advisor_syk_island"
-					}
-				}
-				allowed_civil_war = {
-					is_ai = no
-				}
-				corps_commander = {
-					traits = {
-						Syk_island_trait
-						brilliant_strategist
-					}
-					attack_skill = 3
-					defense_skill = 3
-					planning_skill = 3
-					logistics_skill = 3
-					skill = 1
-					legacy_id = -1
-				}
-				advisor = {
-					cost = 150
-					slot = political_advisor
-					idea_token = Syk_island_advisor
-					ledger = army
-					allowed = {
-						is_ai = no
-					}
-					visible = {
-					}
-					traits = {
-						Syk_island_advisor_trails
-					}
-					ai_will_do = {
-						factor = 0
-					}
-				}
-			}
-			set_country_flag = got_Sky_island_flag
-		}
+		touhou_begin_unified_reform_effect = yes
 	}
 }
 
@@ -5730,10 +5581,8 @@ country_event = {
 	option = {
 		name = touhou_difficulty_select.8.a
 		JAP = {
-			country_event = {
-				id = touhou_difficulty_select.81
-				days = 90
-			}
+			set_country_flag = touhou_japan_lunatic_requested
+			if = { limit = { has_country_flag = touhou_japan_invasion_launched } touhou_japan_lunatic_bonus_effect = yes }
 		}
 		custom_effect_tooltip = touhou_tooltip_difficulty_select_jap
 		hidden_effect = {
@@ -5801,10 +5650,8 @@ country_event = {
 			}
 		}
 		JAP = {
-			country_event = {
-				id = touhou_difficulty_select.81
-				days = 121
-			}
+			set_country_flag = touhou_japan_lunatic_requested
+			if = { limit = { has_country_flag = touhou_japan_invasion_launched } touhou_japan_lunatic_bonus_effect = yes }
 		}
 		custom_effect_tooltip = touhou_tooltip_difficulty_select_both
 		hidden_effect = {
@@ -5837,6 +5684,7 @@ country_event = {
 	id = touhou_difficulty_select.81
 	title = touhou_difficulty_select.81.t
 	desc = touhou_difficulty_select.81.d
+	trigger = { NOT = { original_tag = JAP } } # Japan uses the unified 180-day clock.
 	is_triggered_only = yes
 	option = {
 		name = touhou_difficulty_select.81.a

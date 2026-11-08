@@ -1,4 +1,20 @@
 touhou_debug_decisions = {
+    touhou_debug_become_new_gensokyo = {
+        icon = generic_form_nation
+        allowed = { touhou_is_original_gensokyo_country = yes }
+        available = { is_debug = yes is_ai = no }
+        visible = {
+            touhou_is_original_gensokyo_country = yes
+            NOT = { has_country_flag = touhou_debug_new_gensokyo_done }
+        }
+        fire_only_once = yes
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            custom_effect_tooltip = touhou_debug_become_new_gensokyo_tt
+            hidden_effect = { touhou_debug_become_new_gensokyo_effect = yes }
+        }
+    }
     touhou_debug_annex_gensokyo = {
         icon = generic_research
         available = {

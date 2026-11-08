@@ -1,0 +1,4 @@
+﻿l_english:
+ touhou_debug_become_new_gensokyo:0 "Become New Gensokyo"
+ touhou_debug_become_new_gensokyo_desc:0 "Annex the other Gensokyo countries, take all Gensokyo states, complete the five reforms and immediately enter the unified focus tree. Skips reform prerequisites, reform timers and the ten-day wait for Calls for Reform."
+ touhou_debug_become_new_gensokyo_tt:0 "Annex the other Gensokyo countries and their troops; take and core all Gensokyo states.\nComplete unfinished reforms and become New Gensokyo.\nImmediately load the unified focus tree and apply Calls for Reform. Completed reform rewards and existing focus progress are preserved."

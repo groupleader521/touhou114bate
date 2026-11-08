@@ -1,0 +1,86 @@
+add_namespace = touhou_neighbor_diplomacy
+
+country_event = {
+ id = touhou_neighbor_diplomacy.101
+ title = touhou_neighbor_diplomacy.proposal.t
+ desc = touhou_neighbor_diplomacy.proposal.d
+ picture = GFX_report_event_generic_sign_treaty1
+ is_triggered_only = yes
+ option = {
+  name = touhou_neighbor_diplomacy.accept
+  trigger = { FROM = { exists = yes has_capitulated = no } has_capitulated = no NOT = { has_war_with = FROM } }
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = FROM modifier = touhou_neighbor_agreement_opinion }
+  add_tech_bonus = { name = touhou_neighbor_sov_agreement bonus = 0.25 uses = 1 category = industry }
+  FROM = {
+   add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_agreement_opinion }
+   add_tech_bonus = { name = touhou_neighbor_sov_agreement bonus = 0.25 uses = 1 category = industry }
+   set_country_flag = touhou_neighbor_sov_agreement_accepted
+   country_event = { id = touhou_neighbor_diplomacy.200 days = 1 }
+  }
+ }
+ option = {
+  name = touhou_neighbor_diplomacy.reject
+  ai_chance = { factor = 35 }
+  if = { limit = { FROM = { exists = yes } } FROM = { country_event = { id = touhou_neighbor_diplomacy.201 days = 1 } } }
+ }
+}
+
+country_event = {
+ id = touhou_neighbor_diplomacy.102
+ title = touhou_neighbor_diplomacy.proposal.t
+ desc = touhou_neighbor_diplomacy.proposal.d
+ picture = GFX_report_event_generic_sign_treaty1
+ is_triggered_only = yes
+ option = {
+  name = touhou_neighbor_diplomacy.accept
+  trigger = { FROM = { exists = yes has_capitulated = no } has_capitulated = no NOT = { has_war_with = FROM } }
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = FROM modifier = touhou_neighbor_agreement_opinion }
+  add_tech_bonus = { name = touhou_neighbor_chi_agreement bonus = 0.25 uses = 1 category = industry }
+  FROM = {
+   add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_agreement_opinion }
+   add_tech_bonus = { name = touhou_neighbor_chi_agreement bonus = 0.25 uses = 1 category = industry }
+   set_country_flag = touhou_neighbor_chi_agreement_accepted
+   country_event = { id = touhou_neighbor_diplomacy.200 days = 1 }
+  }
+ }
+ option = {
+  name = touhou_neighbor_diplomacy.reject
+  ai_chance = { factor = 35 }
+  if = { limit = { FROM = { exists = yes } } FROM = { country_event = { id = touhou_neighbor_diplomacy.201 days = 1 } } }
+ }
+}
+
+country_event = {
+ id = touhou_neighbor_diplomacy.103
+ title = touhou_neighbor_diplomacy.proposal.t
+ desc = touhou_neighbor_diplomacy.proposal.d
+ picture = GFX_report_event_generic_sign_treaty1
+ is_triggered_only = yes
+ option = {
+  name = touhou_neighbor_diplomacy.accept
+  trigger = { FROM = { exists = yes has_capitulated = no } has_capitulated = no NOT = { has_war_with = FROM } }
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = FROM modifier = touhou_neighbor_agreement_opinion }
+  add_tech_bonus = { name = touhou_neighbor_man_agreement bonus = 0.25 uses = 1 category = industry }
+  FROM = {
+   add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_agreement_opinion }
+   add_tech_bonus = { name = touhou_neighbor_man_agreement bonus = 0.25 uses = 1 category = industry }
+   set_country_flag = touhou_neighbor_man_agreement_accepted
+   country_event = { id = touhou_neighbor_diplomacy.200 days = 1 }
+  }
+ }
+ option = {
+  name = touhou_neighbor_diplomacy.reject
+  ai_chance = { factor = 35 }
+  if = { limit = { FROM = { exists = yes } } FROM = { country_event = { id = touhou_neighbor_diplomacy.201 days = 1 } } }
+ }
+}
+
+country_event = { id = touhou_neighbor_diplomacy.200 title = touhou_neighbor_diplomacy.accepted.t desc = touhou_neighbor_diplomacy.accepted.d picture = GFX_report_event_generic_sign_treaty1 is_triggered_only = yes option = { name = touhou_neighbor_diplomacy.acknowledge } }
+
+country_event = { id = touhou_neighbor_diplomacy.201 title = touhou_neighbor_diplomacy.rejected.t desc = touhou_neighbor_diplomacy.rejected.d picture = GFX_report_event_generic_sign_treaty1 is_triggered_only = yes option = { name = touhou_neighbor_diplomacy.acknowledge } }
+
+# Retired Japanese proposal: drain old-save queue without rewards.
+country_event = { id = touhou_neighbor_diplomacy.100 hidden = yes is_triggered_only = yes immediate = { } }

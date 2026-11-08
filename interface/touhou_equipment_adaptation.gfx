@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_touhou_unfamiliar_equipment"
+		texturefile = "gfx/interface/ideas/touhou_unfamiliar_equipment.dds"
+	}
+}
