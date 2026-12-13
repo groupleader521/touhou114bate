@@ -675,6 +675,14 @@ equipments = {
 			}
 			has_country_flag = touhou_registered_model_lotus_equipment_0
 		}
+		module_count_limit = {
+			module = ship_lotus_dp_light_battery
+			count < 3
+		}
+		module_count_limit = {
+			module = ship_lotus_secondary_battery
+			count < 3
+		}
 	}
 	lotus_equipment_1 = {
 		archetype = ship_hull_carrier
@@ -824,6 +832,14 @@ equipments = {
 				}
 			}
 			has_country_flag = touhou_registered_model_lotus_equipment_1
+		}
+		module_count_limit = {
+			module = ship_lotus_dp_light_battery
+			count < 3
+		}
+		module_count_limit = {
+			module = ship_lotus_secondary_battery
+			count < 3
 		}
 	}
 	lotus_equipment_2 = {
@@ -980,6 +996,14 @@ equipments = {
 				}
 			}
 			has_country_flag = touhou_registered_model_lotus_equipment_2
+		}
+		module_count_limit = {
+			module = ship_lotus_dp_light_battery
+			count < 3
+		}
+		module_count_limit = {
+			module = ship_lotus_secondary_battery
+			count < 3
 		}
 	}
 	magician_equipment_0 = {

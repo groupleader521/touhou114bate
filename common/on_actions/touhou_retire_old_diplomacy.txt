@@ -1,0 +1,7 @@
+on_actions = { on_startup = { effect = { every_country = {
+ if = { limit = { OR = { has_idea = touhou_focus_intervene_0 has_idea = touhou_focus_intervene_1 has_idea = touhou_focus_intervene_2 } }
+ remove_ideas = touhou_focus_intervene_0
+ remove_ideas = touhou_focus_intervene_1
+ remove_ideas = touhou_focus_intervene_2
+ }
+} } } }

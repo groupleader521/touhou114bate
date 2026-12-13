@@ -1,0 +1,28 @@
+调试决议：成为新生幻想乡
+
+入口：调试模式 → 幻想乡调试工具 → 成为新生幻想乡。
+仅原有 16 个幻想乡国家的玩家可用，政治点消耗为 0，执行后隐藏。
+
+执行顺序：
+1. 若本国是附庸，先独立；吞并其他原有幻想乡国家及其部队。魔界 MKI、KTL 和原版国家不属于吞并对象。
+2. 接管所有带 is_gensokyo_state_flag 的地区并设为本国核心，包含已被外界国家占据的幻想乡地区。
+3. 设置“真正的话事人”的统一标记，补发尚未获得的大宴政治点奖励。
+4. 取消五大改革仍在运行的决议计时，补齐准备标记，并执行尚未完成的改革效果。跳过前置与 90 天计时；已完成改革不重复增加科研槽、人力等奖励。
+5. 执行统一身份、统一全局标记、按政体奖励和国内态度清理，名称切为“新生幻想乡”。
+6. 直接执行“改革呼声”的共享初始化，立即加载 touhou_TOUHOU_focus，包含当前的四国外交模板。保留已完成国策，跳过原来的 10 天事件等待和逐个弹窗确认。
+
+“改革呼声”的原有数值及角色生成移入 touhou_begin_unified_reform_effect，正常剧情和新调试入口共用。独立初始化标记与旧存档变量检测防止重复初始化；即便旧的延迟事件或已经打开的事件选项随后执行，也不会再次扣稳定度或重置国策变量。
+正常剧情仍由原统一决议安排 10 天后事件。此次没有修改国策节点、前置、布局或正式国策配方。
+新生幻想乡国策仍从起点开始；不自动完成统一树中的“新生幻想乡”等后续节点，也不移除“不适应的装备”等与五大改革无关的民族精神。
+
+维护文件：
+common/decisions/touhou_debug_decisions.txt
+common/scripted_effects/touhou_debug_unification.txt
+common/scripted_effects/touhou_unified_reform.txt
+common/scripted_triggers/touhou_debug_unification.txt
+events/touhou.txt 中 touhou_end.4
+校验工具：tools/check_debug_unification.cjs
+固定报告：F:/Hoi4/touhou/docs/debug_unification/validation.json
+改革事件原始备份：F:/Hoi4/touhou/backups/debug_unification/events/touhou.txt，附 SHA256 清单。
+
+脚本模拟不替代引擎实测；仍需游戏内核对决议显示、吞并部队、运行中改革计时清除和国策界面刷新。

@@ -194,4 +194,534 @@ spriteTypes = {
 		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_optional_magic_paired_tail.dds"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_demonforce_heavy_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_demon_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_demonforce_heavy_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_demon_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_demonforce_heavy_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_demon_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_demonforce_heavy_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_demon_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_demonforce_heavy_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_demon_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_demonforce_heavy_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_demon_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_demonforce_super_heavy_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_demon_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_demonforce_super_heavy_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_demon_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_magic_light_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_magic_light_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_magic_light_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_magic_light_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_magic_light_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_magic_light_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_magic_medium_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_magic_medium_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_magic_medium_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_magic_medium_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_magic_medium_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_magic_medium_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_magic_modern_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_magic_modern_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_artillery.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_goliath_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_engine_goliath_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_suspension_goliath_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_suspension.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_armor_goliath_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_armor.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_goliath_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_gun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_goliath_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_engine_goliath_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_suspension_goliath_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_suspension.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_armor_goliath_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_armor.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_goliath_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_gun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_goliath_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_engine_goliath_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_suspension_goliath_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_suspension.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_armor_goliath_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_armor.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_goliath_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_gun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_goliath_4"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_engine_goliath_4"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_suspension_goliath_4"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_suspension.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_armor_goliath_4"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_armor.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_goliath_4"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_gun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_oni_champion_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_oni_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_engine_oni_champion_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_oni_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_suspension_oni_champion_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_oni_suspension.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_armor_oni_champion_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_oni_armor.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_oni_champion_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_oni_gun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_control_evil_armor_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_fairy_control.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_engine_evil_armor_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_fairy_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_suspension_evil_armor_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_fairy_suspension.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_armor_evil_armor_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_fairy_armor.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_mount_evil_armor_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_fairy_gun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_shield_small"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_protection.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_range_small"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_range.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_demonforce_small_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_demonforce_small_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_demonforce_small_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_demonforce_small_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_demonforce_small_5"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_shield_medium"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_protection.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_range_medium"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_range.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_demonforce_medium_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_heavy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_demonforce_medium_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_heavy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_demonforce_medium_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_heavy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_small_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_small_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_small_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_small_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_small_5"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_medium_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_medium_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_medium_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_medium_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_medium_4"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_shield_large"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_protection.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_range_large"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_range.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_large_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_strategic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_large_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_strategic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_large_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_strategic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_magic_large_4"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_strategic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_engine_suicide_puppet_equipment_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/tank_magic_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_shield_suicide_puppet_equipment_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_protection.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_range_suicide_puppet_equipment_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_range.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_suicide_puppet_equipment_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_puppet_suicide.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_engine_tengu_fighter_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_shield_tengu_fighter_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_demon_protection.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_range_tengu_fighter_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_range.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_tengu_fighter_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_tengu_weapon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_engine_cas_boli_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_shield_cas_boli_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_protection.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_range_cas_boli_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_range.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_cas_boli_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_boli_weapon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_engine_desires_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_engine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_shield_desires_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_protection.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_range_desires_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_magic_range.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_desires_equipment_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_desires_weapon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_small_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_small_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_small_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_small_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_small_5"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_fighter.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_medium_0"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_medium_1"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_medium_2"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_medium_3"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_tactical.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_touhou_fit_air_mission_wakan_medium_4"
+		texturefile = "gfx/interface/equipmentdesigner/touhou_modules/icons/air_wakan_tactical.dds"
+		legacy_lazy_load = no
+	}
 }

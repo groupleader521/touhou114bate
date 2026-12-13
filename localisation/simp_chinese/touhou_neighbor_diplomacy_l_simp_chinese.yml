@@ -1,0 +1,13 @@
+﻿l_simp_chinese:
+ touhou_neighbor_diplomacy.proposal.t:0 "幻想乡提出合作备忘录"
+ touhou_neighbor_diplomacy.proposal.d:0 "[From.GetName]希望在既有交流基础上与我们签订合作备忘录，扩大民用技术与人员交流。我们可以接受这项有限合作，也可以暂缓回应。"
+ touhou_neighbor_diplomacy.accept:0 "接受合作提议"
+ touhou_neighbor_diplomacy.reject:0 "目前不宜推进"
+ touhou_neighbor_diplomacy.acknowledge:0 "我们了解了"
+ touhou_neighbor_diplomacy.accepted.t:0 "合作备忘录获准"
+ touhou_neighbor_diplomacy.accepted.d:0 "[From.GetName]同意了我们的合作提议。双方将扩大技术交流，并以定期联络维持友好关系。"
+ touhou_neighbor_diplomacy.rejected.t:0 "合作提议被搁置"
+ touhou_neighbor_diplomacy.rejected.d:0 "[From.GetName]暂时不愿推进合作备忘录。此前的交流成果仍然保留。"
+ touhou_neighbor_contact_opinion:0 "正式外交接触"
+ touhou_neighbor_exchange_opinion:0 "技术与人员交流"
+ touhou_neighbor_agreement_opinion:0 "区域合作备忘录"

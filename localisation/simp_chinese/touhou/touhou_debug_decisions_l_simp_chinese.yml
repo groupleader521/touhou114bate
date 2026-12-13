@@ -1,5 +1,8 @@
 ﻿l_simp_chinese:
  touhou_debug_decisions:0 "幻想乡调试工具"
+ touhou_debug_become_new_gensokyo:0 "成为新生幻想乡"
+ touhou_debug_become_new_gensokyo_desc:0 "一键吞并其他幻想乡国家并接管幻想乡全部地区，完成五大改革，落实“真正的话事人”和“统一幻想乡”的结果，并直接进入“改革呼声”后的新生幻想乡国策树。无需等待改革前置、90天改革计时或统一后的10天事件。"
+ touhou_debug_become_new_gensokyo_tt:0 "吞并其他幻想乡国家及其部队；接管并核心化幻想乡全部地区。\n完成尚未完成的社会、政府、科研、军事、工业改革。\n成为§Y新生幻想乡§!，立即切换至统一后的国策树并初始化“改革呼声”效果。\n已完成改革的奖励和已有统一国策进度不会重复发放或重置。"
  touhou_debug_decisions_desc:0 "仅在调试模式下显示的测试决议，用于快速调整领土、改革、角色和工业。"
  touhou_debug_annex_gensokyo:0 "接管幻想乡全部地区"
  touhou_debug_annex_gensokyo_desc:0 "将所有标记为幻想乡地区的州转交给本国。"

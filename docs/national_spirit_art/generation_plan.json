@@ -1,0 +1,13 @@
+[
+  {
+    "id": "touhou_unfamiliar_equipment",
+    "name": "不适应的装备",
+    "source": "gfx/interface/ideas/source/touhou_unfamiliar_equipment.png",
+    "texture": "gfx/interface/ideas/touhou_unfamiliar_equipment.dds",
+    "size": [60, 68],
+    "generator": "image_gen",
+    "references": ["gfx/interface/ideas/fantasy_army.dds", "gfx/interface/ideas/fantasy_industry.dds", "gfx/interface/ideas/fantasy_research.dds"],
+    "prompt": "One transparent HOI4 Touhou national-spirit icon, compact old-fashioned hand-painted equipment illustration, desaturated dark teal/olive, aged brown/gunmetal, strong dark contour and restrained highlights. Cracked dark-teal armored breastplate behind a diagonal wood-stock rifle, loose bent gear, cream ofuda charm with faded red ribbon. Clear silhouette readable at 60x68. No text, frame, background, neon or character portrait. Match existing fantasy_army/fantasy_industry/fantasy_research UI family.",
+    "conversion": "Preserve generated alpha; crop transparent padding only, fit proportionally inside 56x64, center on 60x68 RGBA canvas; encode true DDS and verify decoded pixels."
+  }
+]

@@ -1,0 +1,304 @@
+
+
+
+
+
+shared_focus = {
+	id = touhou_neighbor_sov_contact
+	icon = GFX_goal_generic_intelligence_exchange
+	cost = 5
+	x = 30
+	y = 1
+	prerequisite = { focus = touhou_into_the_world }
+	available = { SOV = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = SOV modifier = touhou_neighbor_contact_opinion }
+	SOV = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_contact_opinion } }
+	add_political_power = 25
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_sov_economic
+	icon = GFX_goal_generic_construct_civ_factory
+	cost = 5
+	x = 29
+	y = 2
+	prerequisite = { focus = touhou_neighbor_sov_contact }
+	mutually_exclusive = { focus = touhou_neighbor_sov_military }
+	available = { SOV = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = SOV modifier = touhou_neighbor_exchange_opinion }
+	SOV = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_exchange_opinion } }
+	add_tech_bonus = { name = touhou_neighbor_sov_economic bonus = 0.25 uses = 1 category = industry }
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_sov_military
+	icon = GFX_goal_generic_army_doctrines
+	cost = 5
+	x = 31
+	y = 2
+	prerequisite = { focus = touhou_neighbor_sov_contact }
+	mutually_exclusive = { focus = touhou_neighbor_sov_economic }
+	available = { SOV = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = SOV modifier = touhou_neighbor_exchange_opinion }
+	SOV = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_exchange_opinion } }
+	army_experience = 10
+	add_tech_bonus = { name = touhou_neighbor_sov_military bonus = 0.25 uses = 1 category = support_tech }
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_sov_agreement
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 5
+	x = 30
+	y = 3
+	prerequisite = { focus = touhou_neighbor_sov_economic focus = touhou_neighbor_sov_military }
+	available = { SOV = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	SOV = { country_event = { id = touhou_neighbor_diplomacy.101 days = 1 } }
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_chi_contact
+	icon = GFX_goal_generic_intelligence_exchange
+	cost = 5
+	x = 34
+	y = 1
+	prerequisite = { focus = touhou_into_the_world }
+	available = { CHI = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = CHI modifier = touhou_neighbor_contact_opinion }
+	CHI = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_contact_opinion } }
+	add_political_power = 25
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_chi_economic
+	icon = GFX_goal_generic_construct_civ_factory
+	cost = 5
+	x = 33
+	y = 2
+	prerequisite = { focus = touhou_neighbor_chi_contact }
+	mutually_exclusive = { focus = touhou_neighbor_chi_military }
+	available = { CHI = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = CHI modifier = touhou_neighbor_exchange_opinion }
+	CHI = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_exchange_opinion } }
+	add_tech_bonus = { name = touhou_neighbor_chi_economic bonus = 0.25 uses = 1 category = industry }
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_chi_military
+	icon = GFX_goal_generic_army_doctrines
+	cost = 5
+	x = 35
+	y = 2
+	prerequisite = { focus = touhou_neighbor_chi_contact }
+	mutually_exclusive = { focus = touhou_neighbor_chi_economic }
+	available = { CHI = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = CHI modifier = touhou_neighbor_exchange_opinion }
+	CHI = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_exchange_opinion } }
+	army_experience = 10
+	add_tech_bonus = { name = touhou_neighbor_chi_military bonus = 0.25 uses = 1 category = support_tech }
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_chi_agreement
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 5
+	x = 34
+	y = 3
+	prerequisite = { focus = touhou_neighbor_chi_economic focus = touhou_neighbor_chi_military }
+	available = { CHI = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	CHI = { country_event = { id = touhou_neighbor_diplomacy.102 days = 1 } }
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_man_contact
+	icon = GFX_goal_generic_intelligence_exchange
+	cost = 5
+	x = 38
+	y = 1
+	prerequisite = { focus = touhou_into_the_world }
+	available = { MAN = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = MAN modifier = touhou_neighbor_contact_opinion }
+	MAN = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_contact_opinion } }
+	add_political_power = 25
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_man_economic
+	icon = GFX_goal_generic_construct_civ_factory
+	cost = 5
+	x = 37
+	y = 2
+	prerequisite = { focus = touhou_neighbor_man_contact }
+	mutually_exclusive = { focus = touhou_neighbor_man_military }
+	available = { MAN = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = MAN modifier = touhou_neighbor_exchange_opinion }
+	MAN = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_exchange_opinion } }
+	add_tech_bonus = { name = touhou_neighbor_man_economic bonus = 0.25 uses = 1 category = industry }
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_man_military
+	icon = GFX_goal_generic_army_doctrines
+	cost = 5
+	x = 39
+	y = 2
+	prerequisite = { focus = touhou_neighbor_man_contact }
+	mutually_exclusive = { focus = touhou_neighbor_man_economic }
+	available = { MAN = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	add_opinion_modifier = { target = MAN modifier = touhou_neighbor_exchange_opinion }
+	MAN = { add_opinion_modifier = { target = ROOT modifier = touhou_neighbor_exchange_opinion } }
+	army_experience = 10
+	add_tech_bonus = { name = touhou_neighbor_man_military bonus = 0.25 uses = 1 category = support_tech }
+	}
+}
+
+shared_focus = {
+	id = touhou_neighbor_man_agreement
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 5
+	x = 38
+	y = 3
+	prerequisite = { focus = touhou_neighbor_man_economic focus = touhou_neighbor_man_military }
+	available = { MAN = { exists = yes has_capitulated = no NOT = { has_war_with = ROOT } } }
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 2 }
+	completion_reward = {
+	MAN = { country_event = { id = touhou_neighbor_diplomacy.103 days = 1 } }
+	}
+}
+
+shared_focus = {
+	id = touhou_japan_watch
+	icon = GFX_goal_generic_intelligence_exchange
+	cost = 5
+	x = 26
+	y = 1
+	prerequisite = { focus = touhou_into_the_world }
+	available = { JAP = { exists = yes has_capitulated = no } }
+	cancel_if_invalid = no
+	continue_if_invalid = yes
+	available_if_capitulated = no
+	bypass = { OR = { NOT = { country_exists = JAP } JAP = { has_capitulated = yes } } }
+	ai_will_do = { factor = 5 }
+	completion_reward = { add_war_support = 0.1
+	add_political_power = 25 }
+}
+
+shared_focus = {
+	id = touhou_japan_defences
+	icon = GFX_goal_generic_army_doctrines
+	cost = 5
+	x = 26
+	y = 2
+	prerequisite = { focus = touhou_japan_watch }
+	available = { JAP = { exists = yes has_capitulated = no } }
+	cancel_if_invalid = no
+	continue_if_invalid = yes
+	available_if_capitulated = no
+	bypass = { OR = { NOT = { country_exists = JAP } JAP = { has_capitulated = yes } } }
+	ai_will_do = { factor = 5 }
+	completion_reward = { army_experience = 15
+	add_tech_bonus = { name = touhou_japan_defences bonus = 0.5 uses = 1 category = infantry_weapons category = artillery } }
+}
+
+shared_focus = {
+	id = touhou_japan_supplies
+	icon = GFX_goal_generic_construct_civ_factory
+	cost = 5
+	x = 26
+	y = 3
+	prerequisite = { focus = touhou_japan_defences }
+	available = { JAP = { exists = yes has_capitulated = no } }
+	cancel_if_invalid = no
+	continue_if_invalid = yes
+	available_if_capitulated = no
+	bypass = { OR = { NOT = { country_exists = JAP } JAP = { has_capitulated = yes } } }
+	ai_will_do = { factor = 5 }
+	completion_reward = { army_experience = 25
+	add_tech_bonus = { name = touhou_japan_supplies bonus = 0.5 uses = 1 category = support_tech } }
+}
+
+shared_focus = {
+	id = touhou_japan_command
+	icon = GFX_goal_generic_army_doctrines
+	cost = 5
+	x = 26
+	y = 4
+	prerequisite = { focus = touhou_japan_supplies }
+	available = { JAP = { exists = yes has_capitulated = no } has_war_with = JAP }
+	cancel_if_invalid = no
+	continue_if_invalid = yes
+	available_if_capitulated = no
+	bypass = { OR = { NOT = { country_exists = JAP } JAP = { has_capitulated = yes } } }
+	ai_will_do = { factor = 5 }
+	completion_reward = { army_experience = 35
+	add_command_power = 25
+	add_war_support = 0.1 }
+}

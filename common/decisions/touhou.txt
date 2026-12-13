@@ -439,6 +439,7 @@ touhou_unify = {
 			set_cosmetic_tag = TOUHOU_UNIFIED
 			set_global_flag = touhou_all_country_unify
 			set_country_flag = touhou_all_country_unify_for_country
+			touhou_start_japan_invasion_countdown_effect = yes
 			set_variable = {
 				global.TOUHOU_var_country = FROM
 			}

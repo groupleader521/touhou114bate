@@ -13,13 +13,13 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_1",
       "values": {
-        "build_cost_ic": 0.9,
-        "reliability": 0.025,
+        "build_cost_ic": 0.6,
+        "reliability": 0.035,
         "fuel_consumption": 0.08
       },
       "resources": {},
       "multiply": {
-        "breakthrough": 0.14
+        "breakthrough": 0.17
       },
       "missionStats": [],
       "optional": true,
@@ -60,14 +60,14 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_2",
       "values": {
-        "build_cost_ic": 1.9,
-        "soft_attack": 1,
+        "build_cost_ic": 1.5,
+        "soft_attack": 2,
         "fuel_consumption": 0.12,
         "reliability": -0.03
       },
       "resources": {},
       "multiply": {
-        "breakthrough": 0.21
+        "breakthrough": 0.26
       },
       "missionStats": [],
       "optional": true,
@@ -108,14 +108,14 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_3",
       "values": {
-        "build_cost_ic": 3.4,
-        "reliability": -0.055,
+        "build_cost_ic": 2.6,
+        "reliability": -0.05,
         "fuel_consumption": 0.2
       },
       "resources": {},
       "multiply": {
-        "breakthrough": 0.28,
-        "soft_attack": 0.08,
+        "breakthrough": 0.38,
+        "soft_attack": 0.09,
         "defense": -0.05
       },
       "missionStats": [],
@@ -1304,13 +1304,13 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_1",
       "values": {
-        "build_cost_ic": 1,
+        "build_cost_ic": 0.5,
         "maximum_speed": -0.1
       },
       "resources": {},
       "multiply": {
-        "defense": 0.22,
-        "breakthrough": -0.04
+        "defense": 0.36,
+        "breakthrough": -0.02
       },
       "missionStats": [],
       "optional": true,
@@ -1351,13 +1351,13 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_2",
       "values": {
-        "build_cost_ic": 2,
+        "build_cost_ic": 1.4,
         "reliability": 0.04,
-        "maximum_speed": -0.25
+        "maximum_speed": -0.2
       },
       "resources": {},
       "multiply": {
-        "defense": 0.32
+        "defense": 0.55
       },
       "missionStats": [],
       "optional": true,
@@ -1398,15 +1398,15 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_3",
       "values": {
-        "build_cost_ic": 3.2,
-        "maximum_speed": -0.35,
+        "build_cost_ic": 2.5,
+        "maximum_speed": -0.3,
         "fuel_consumption": 0.15
       },
       "resources": {},
       "multiply": {
-        "defense": 0.45,
-        "armor_value": 0.06,
-        "breakthrough": -0.08
+        "defense": 0.75,
+        "armor_value": 0.08,
+        "breakthrough": -0.05
       },
       "missionStats": [],
       "optional": true,
@@ -2583,12 +2583,12 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_1",
       "values": {
-        "build_cost_ic": 1,
+        "build_cost_ic": 0.7,
         "reliability": -0.04
       },
       "resources": {},
       "multiply": {
-        "breakthrough": 0.2,
+        "breakthrough": 0.23,
         "defense": -0.05
       },
       "missionStats": [],
@@ -2630,13 +2630,13 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_2",
       "values": {
-        "build_cost_ic": 2.2,
-        "reliability": -0.065
+        "build_cost_ic": 1.7,
+        "reliability": -0.055
       },
       "resources": {},
       "multiply": {
         "soft_attack": 0.07,
-        "breakthrough": 0.27,
+        "breakthrough": 0.34,
         "defense": -0.06
       },
       "missionStats": [],
@@ -2678,13 +2678,13 @@
       "category": "touhou_tank_radio_module",
       "source": "tank_radio_3",
       "values": {
-        "build_cost_ic": 3.5,
-        "reliability": -0.1,
+        "build_cost_ic": 2.9,
+        "reliability": -0.08,
         "fuel_consumption": 0.3
       },
       "resources": {},
       "multiply": {
-        "breakthrough": 0.34,
+        "breakthrough": 0.48,
         "hard_attack": 0.09,
         "defense": -0.1
       },

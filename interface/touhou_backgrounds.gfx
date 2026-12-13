@@ -1,0 +1,62 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_load_touhou_botb_small"
+		texturefile = "gfx/loadingscreens/load_touhou_botb_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_10_small"
+		texturefile = "gfx/loadingscreens/load_touhou_10_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_11_small"
+		texturefile = "gfx/loadingscreens/load_touhou_11_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_12_small"
+		texturefile = "gfx/loadingscreens/load_touhou_12_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_13_small"
+		texturefile = "gfx/loadingscreens/load_touhou_13_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_bba_small"
+		texturefile = "gfx/loadingscreens/load_touhou_bba_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_dod_small"
+		texturefile = "gfx/loadingscreens/load_touhou_dod_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_lar_small"
+		texturefile = "gfx/loadingscreens/load_touhou_lar_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_mtg_small"
+		texturefile = "gfx/loadingscreens/load_touhou_mtg_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_mtg_2_small"
+		texturefile = "gfx/loadingscreens/load_touhou_mtg_2_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_nsb_small"
+		texturefile = "gfx/loadingscreens/load_touhou_nsb_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_nsb2_small"
+		texturefile = "gfx/loadingscreens/load_touhou_nsb2_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_tfv_small"
+		texturefile = "gfx/loadingscreens/load_touhou_tfv_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_tiger_small"
+		texturefile = "gfx/loadingscreens/load_touhou_tiger_small.dds"
+	}
+	spriteType = {
+		name = "GFX_load_touhou_wtt_small"
+		texturefile = "gfx/loadingscreens/load_touhou_wtt_small.dds"
+	}
+}

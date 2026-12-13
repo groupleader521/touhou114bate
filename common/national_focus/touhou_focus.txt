@@ -666,217 +666,23 @@
 		}
 	}
 		
-	shared_focus = {#幻想乡外交部
-		id = touhou_into_the_world
-		icon = GFX_goal_generic_intelligence_exchange
-		x = 26
-		y = 0
-		cost = 5
-
-		available = {
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_political_power = 100
-			custom_effect_tooltip = touhou_into_the_world_tooltip
-		}
+	shared_focus = {
+	id = touhou_into_the_world
+	icon = GFX_goal_generic_intelligence_exchange
+	cost = 5
+	x = 32
+	y = 0
+	available = {
 	}
-	shared_focus = {#干涉重心
-		id = touhou_focus_intervene
-		icon = GFX_goal_generic_political_pressure
-		prerequisite = { focus = touhou_into_the_world }
-		mutually_exclusive = { focus = touhou_focus_diplomacy }
-		x = -1
-		y = 1
-		relative_position_id = touhou_into_the_world
-		cost = 5
-
-		available = {
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_ideas = touhou_focus_intervene_0
-			set_rule = {
-				can_send_volunteers = yes
-			}
-		}
+	ai_will_do = {
+		factor = 1
 	}
-	shared_focus = {#外交重心
-		id = touhou_focus_diplomacy
-		icon = GFX_goal_generic_neutrality_focus
-		prerequisite = { focus = touhou_into_the_world }
-		mutually_exclusive = { focus = touhou_focus_intervene }
-		x = 1
-		y = 1
-		relative_position_id = touhou_into_the_world
-		cost = 5
-
-		available = {
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_ideas = touhou_no_need_help
-		}
+	available_if_capitulated = yes
+	completion_reward = {
+		add_political_power = 100
 	}
-	shared_focus = {#潜在威胁评估小组
-		id = touhou_threat_assessment
-		icon = GFX_goal_generic_forceful_treaty
-		prerequisite = { focus = touhou_focus_diplomacy }
-		x = 1
-		y = 1
-		relative_position_id = touhou_focus_diplomacy
-		cost = 5
+}
 
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_political_power = 150
-			add_stability = 0.05
-			custom_effect_tooltip = touhou_threat_assessment_tooltip
-		}
-	}
-
-	shared_focus = {#东方神秘力量
-		id = touhou_east_mystical_power
-		icon = GFX_goal_generic_propaganda
-		prerequisite = { focus = touhou_threat_assessment }
-		mutually_exclusive = { focus = touhou_close_action }
-		x = -1
-		y = 1
-		relative_position_id = touhou_threat_assessment
-		cost = 5
-
-		available = {
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			unlock_decision_tooltip = touhou_d_east_mystical_power
-			custom_effect_tooltip = touhou_east_mystical_power_tooltip
-		}
-	}
-	shared_focus = {#极密行动
-		id = touhou_close_action
-		icon = GFX_goal_anschluss
-		prerequisite = { focus = touhou_threat_assessment }
-		mutually_exclusive = { focus = touhou_east_mystical_power }
-		x = 1
-		y = 1
-		relative_position_id = touhou_threat_assessment
-		cost = 5
-
-		available = {
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			unlock_decision_tooltip = touhou_d_close_action
-			custom_effect_tooltip =  touhou_close_action_tooltip
-		}
-	}
-	shared_focus = {#世界战场
-		id = touhou_war_world
-		icon = GFX_goal_generic_military_sphere
-		prerequisite = { focus = touhou_focus_intervene }
-		x = -1
-		y = 1
-		relative_position_id = touhou_focus_intervene
-		cost = 5
-
-		available = {
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			swap_ideas = {
-				remove_idea = touhou_focus_intervene_0
-				add_idea = touhou_focus_intervene_1
-			}
-			add_war_support = 0.05
-		}
-	}
-	shared_focus = {#地下行动处
-		id = touhou_underground
-		icon = GFX_goal_generic_more_territorial_claims
-		prerequisite = { focus = touhou_war_world }
-		mutually_exclusive = { focus = touhou_strategy_mediate }
-		x = -1
-		y = 1
-		relative_position_id = touhou_war_world
-		cost = 5
-
-		available = {
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			swap_ideas = {
-				remove_idea = touhou_focus_intervene_1
-				add_idea = touhou_focus_intervene_2
-			}
-			add_war_support = 0.05
-			division_template = {
-				name = "斩首小队"
-				regiments = {
-					infantry = { x = 0 y = 0 }
-					infantry = { x = 0 y = 1 }
-					infantry = { x = 0 y = 2 }
-					infantry = { x = 0 y = 3 }
-				}
-			}
-			unlock_decision_tooltip = touhou_decapitation
-			custom_effect_tooltip = touhou_underground_tooltip
-		}
-	}
-	shared_focus = {#战略性调停
-		id = touhou_strategy_mediate
-		icon = GFX_goal_generic_territory_or_war
-		prerequisite = { focus = touhou_war_world }
-		mutually_exclusive = { focus = touhou_underground }
-		x = 1
-		y = 1
-		relative_position_id = touhou_war_world
-		cost = 5
-
-		available = {
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available_if_capitulated = yes
-
-		completion_reward = {
-			unlock_decision_tooltip = touhou_diplomacy_war_stop
-			custom_effect_tooltip = touhou_strategy_mediate_tooltip
-		}
-	}
 #	
 	# shared_focus = {#加固博丽大结界
 	# 	id = touhou_power_boli_wall

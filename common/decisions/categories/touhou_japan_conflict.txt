@@ -1,0 +1,9 @@
+touhou_resist_japanese_aggression = {
+ icon = GFX_decision_category_military_operation
+ priority = 10000
+ allowed = { touhou_is_original_gensokyo_country = yes }
+ visible = {
+  has_country_flag = touhou_japan_invasion_scheduled
+  NOT = { has_country_flag = touhou_japan_invasion_resolved }
+ }
+}

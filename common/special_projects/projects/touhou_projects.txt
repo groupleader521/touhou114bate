@@ -1280,6 +1280,23 @@ sp_touhou_lotus = {
 			custom_effect_tooltip = sp_touhou_lotus_reward
 			touhou_sync_vanilla_military = yes
 		}
+		enable_equipment_modules = {
+			ship_lotus_heavy_battery_plus
+			ship_lotus_medium_light_battery
+			ship_lotus_deck_space_plus
+			ship_lotus_anti_air
+			ship_lotus_engine_BB
+			ship_lotus_engine_DD
+			ship_lotus_engine_CV
+			ship_lotus_armor
+			ship_lotus_armor_thin
+			ship_lotus_armor_thick
+			ship_lotus_fire_control_system
+			ship_lotus_radar
+			ship_lotus_airplane_launcher
+			ship_lotus_secondary_battery
+			ship_lotus_dp_light_battery
+		}
 	}
 }
 sp_touhou_magician = {

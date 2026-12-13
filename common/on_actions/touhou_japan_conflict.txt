@@ -1,0 +1,2 @@
+# Upgrade an already unified save once; loading does not reset a queued timer.
+on_actions = { on_startup = { effect = { every_country = { touhou_start_japan_invasion_countdown_effect = yes } } } }

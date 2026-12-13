@@ -1,0 +1,12 @@
+﻿l_simp_chinese:
+ touhou_japan_conflict.1.t:0 "日本正在准备入侵"
+ touhou_japan_conflict.1.d:0 "统一后的第一批边境报告已经送到。日军正在集结兵员、征用运输船，并勘察通往幻想乡的道路。外交部判断，这些部署是进攻的准备。\n\n日本将在§Y180天后§!发动入侵。我们必须在这段时间内整顿驻军，安排物资运输，并把警报送到可能遭到进攻的村镇。"
+ touhou_japan_conflict.1.a:0 "通知各地，准备迎战。"
+ touhou_japan_conflict.3.t:0 "日军发动进攻"
+ touhou_japan_conflict.3.d:0 "前线传来交火报告。日军已经向幻想乡发动进攻，驻军正按预定部署接敌。各地立即执行战时运输安排，将伤员接收点和疏散路线通知居民。"
+ touhou_japan_conflict.3.a:0 "按计划作战。"
+ touhou_resist_japanese_aggression:0 "对抗日本侵略"
+ touhou_resist_japanese_aggression_desc:0 "日军正在准备进攻幻想乡。边境驻军和地方当局必须抓紧部署，检查交通线路，将弹药、药品和粮食送往可能遭到进攻的地区。"
+ touhou_japan_invasion_countdown:0 "日本入侵倒计时"
+ touhou_japan_invasion_countdown_desc:0 "日军的集结还在继续。倒计时结束后，日本将向我们宣战。趁准备时间尚未耗尽，各部队应完成部署，地方当局也要安排好疏散和救护。\n\n§Y此任务自动计时，无需点击。§!"
+ touhou_japan_invasion_countdown_tt:0 "日本将向我们发动§R吞并战争§!。"

@@ -1648,7 +1648,11 @@
           "value": [],
           "op": "="
         }
-      ]
+      ],
+      "balance": {
+        "air_attack": 24,
+        "air_defence": 12
+      }
     },
     {
       "id": "touhou_demonforce_fighter_equipment_1",
@@ -1754,7 +1758,11 @@
           "value": [],
           "op": "="
         }
-      ]
+      ],
+      "balance": {
+        "air_attack": 38,
+        "air_defence": 19
+      }
     },
     {
       "id": "touhou_demonforce_CAS_equipment_1",
@@ -27118,22 +27126,23 @@
       "id": "touhou_air_demonforce_small_0_protection",
       "name": "有翼·妖羽护甲",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
-        "air_defence": 13,
-        "reliability": 0.4,
+        "air_defence": 7.8,
+        "reliability": 0.2,
         "build_cost_ic": 3,
-        "weight": 2.75
+        "weight": 1.98
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_demonforce_small_0_range",
       "name": "有翼·妖力续航器官",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 540,
         "air_agility": 7.5,
@@ -27142,26 +27151,28 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_range"
+      "iconAsset": "air_demon_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_demonforce_fighter_equipment_0",
       "name": "有翼·妖羽撕裂武装",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_demonforce_small_0",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
         "build_cost_ic": 4,
-        "air_attack": 54,
-        "weight": 2.75
+        "air_attack": 24,
+        "weight": 2.2
       },
       "resources": {
         "aluminium": 2,
         "rubber": 1
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_demon_fighter"
+      "iconAsset": "air_demon_fighter",
+      "fitCategory": "fit_air_mission_demonforce_small_0"
     },
     {
       "id": "touhou_air_demonforce_small_1_engine",
@@ -27183,22 +27194,23 @@
       "id": "touhou_air_demonforce_small_1_protection",
       "name": "飞禽·妖羽护甲",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 5.2,
-        "reliability": 0.4,
-        "build_cost_ic": 3.5999999999999996,
-        "weight": 4
+        "reliability": 0.2,
+        "build_cost_ic": 3.6,
+        "weight": 2.88
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_demonforce_small_1_range",
       "name": "飞禽·妖力续航器官",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 480,
         "air_agility": 9,
@@ -27207,48 +27219,51 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_range"
+      "iconAsset": "air_demon_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_demonforce_fighter_equipment_1",
       "name": "飞禽·妖羽撕裂武装",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_demonforce_small_1",
       "values": {
         "naval_strike_attack": 2,
         "naval_strike_targetting": 10,
         "build_cost_ic": 10.8,
         "air_range": 550,
-        "air_attack": 60,
-        "air_defence": 22,
-        "weight": 4
+        "air_attack": 38,
+        "air_defence": 11,
+        "weight": 3.2
       },
       "resources": {
         "aluminium": 3,
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_demon_fighter"
+      "iconAsset": "air_demon_fighter",
+      "fitCategory": "fit_air_mission_demonforce_small_1"
     },
     {
       "id": "touhou_air_weapon_demonforce_CAS_equipment_1",
       "name": "雄鹰·妖禽俯冲武装",
       "source": "bomb_locks",
-      "category": "touhou_cas_weapon",
+      "category": "touhou_fit_air_mission_demonforce_small_1",
       "values": {
         "fuel_consumption": 0.05,
         "build_cost_ic": 4.8,
         "air_ground_attack": 7,
         "maximum_speed": 100,
         "air_attack": 24,
-        "weight": 4
+        "weight": 3.2
       },
       "resources": {
         "aluminium": 3,
         "rubber": 2
       },
       "nativeCategory": "cas_weapon",
-      "iconAsset": "air_demon_cas"
+      "iconAsset": "air_demon_cas",
+      "fitCategory": "fit_air_mission_demonforce_small_1"
     },
     {
       "id": "touhou_air_demonforce_small_2_engine",
@@ -27270,22 +27285,23 @@
       "id": "touhou_air_demonforce_small_2_protection",
       "name": "灵鸟·妖羽护甲",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 9.75,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 6,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_demonforce_small_2_range",
       "name": "灵鸟·妖力续航器官",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 690,
         "air_agility": 10,
@@ -27294,13 +27310,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_range"
+      "iconAsset": "air_demon_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_demonforce_fighter_equipment_2",
       "name": "灵鸟·妖羽撕裂武装",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_demonforce_small_2",
       "values": {
         "naval_strike_attack": 4,
         "naval_strike_targetting": 10,
@@ -27308,20 +27325,21 @@
         "air_range": 650,
         "air_attack": 60,
         "air_defence": 15,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "aluminium": 4,
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_demon_fighter"
+      "iconAsset": "air_demon_fighter",
+      "fitCategory": "fit_air_mission_demonforce_small_2"
     },
     {
       "id": "touhou_air_weapon_demonforce_CAS_equipment_2",
       "name": "女武神·妖禽俯冲武装",
       "source": "bomb_locks",
-      "category": "touhou_cas_weapon",
+      "category": "touhou_fit_air_mission_demonforce_small_2",
       "values": {
         "fuel_consumption": 0.05,
         "build_cost_ic": 8,
@@ -27329,14 +27347,15 @@
         "maximum_speed": 70,
         "air_agility": 2,
         "air_attack": 40,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "aluminium": 3,
         "rubber": 3
       },
       "nativeCategory": "cas_weapon",
-      "iconAsset": "air_demon_cas"
+      "iconAsset": "air_demon_cas",
+      "fitCategory": "fit_air_mission_demonforce_small_2"
     },
     {
       "id": "touhou_air_demonforce_small_3_engine",
@@ -27358,22 +27377,23 @@
       "id": "touhou_air_demonforce_small_3_protection",
       "name": "神乌·妖羽护甲",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 11.05,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 10.5,
-        "weight": 7.5
+        "weight": 5.4
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_demonforce_small_3_range",
       "name": "神乌·妖力续航器官",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 780,
         "air_agility": 11,
@@ -27382,13 +27402,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_range"
+      "iconAsset": "air_demon_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_demonforce_fighter_equipment_3",
       "name": "神乌·妖羽撕裂武装",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_demonforce_small_3",
       "values": {
         "naval_strike_attack": 6,
         "naval_strike_targetting": 10,
@@ -27396,7 +27417,7 @@
         "air_range": 1100,
         "air_attack": 90,
         "air_defence": 18,
-        "weight": 7.5
+        "weight": 6
       },
       "resources": {
         "steel": 1,
@@ -27404,13 +27425,14 @@
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_demon_fighter"
+      "iconAsset": "air_demon_fighter",
+      "fitCategory": "fit_air_mission_demonforce_small_3"
     },
     {
       "id": "touhou_air_weapon_demonforce_CAS_equipment_3",
       "name": "瓦尔基莉·妖禽俯冲武装",
       "source": "bomb_locks",
-      "category": "touhou_cas_weapon",
+      "category": "touhou_fit_air_mission_demonforce_small_3",
       "values": {
         "fuel_consumption": 0.05,
         "build_cost_ic": 14,
@@ -27418,14 +27440,15 @@
         "maximum_speed": 25,
         "air_agility": 10,
         "air_attack": 60,
-        "weight": 7.5
+        "weight": 6
       },
       "resources": {
         "aluminium": 4,
         "rubber": 3
       },
       "nativeCategory": "cas_weapon",
-      "iconAsset": "air_demon_cas"
+      "iconAsset": "air_demon_cas",
+      "fitCategory": "fit_air_mission_demonforce_small_3"
     },
     {
       "id": "touhou_air_demonforce_small_5_engine",
@@ -27447,22 +27470,23 @@
       "id": "touhou_air_demonforce_small_5_protection",
       "name": "迦楼罗·妖羽护甲",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 24.7,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 18,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_demonforce_small_5_range",
       "name": "迦楼罗·妖力续航器官",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 1680,
         "air_agility": 12,
@@ -27471,19 +27495,20 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_range"
+      "iconAsset": "air_demon_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_demonforce_jet_fighter_equipment_2",
       "name": "迦楼罗·妖羽撕裂武装",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_demonforce_small_5",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
         "build_cost_ic": 24,
         "air_attack": 120,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "aluminium": 3,
@@ -27491,7 +27516,8 @@
         "rubber": 1
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_demon_fighter"
+      "iconAsset": "air_demon_fighter",
+      "fitCategory": "fit_air_mission_demonforce_small_5"
     },
     {
       "id": "touhou_air_demonforce_medium_1_engine",
@@ -27513,22 +27539,23 @@
       "id": "touhou_air_demonforce_medium_1_protection",
       "name": "巨翅·妖羽护甲",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 20.8,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 6,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_demonforce_medium_1_range",
       "name": "巨翅·妖力续航器官",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 720,
         "air_agility": 7.5,
@@ -27537,26 +27564,28 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_demon_range"
+      "iconAsset": "air_demon_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_demonforce_heavy_fighter_equipment_1",
       "name": "巨翅·巨翼猎空武装",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_demonforce_medium_1",
       "values": {
         "naval_strike_attack": 3,
         "naval_strike_targetting": 6,
         "build_cost_ic": 8,
         "air_attack": 40,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "aluminium": 3,
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_demon_heavy"
+      "iconAsset": "air_demon_heavy",
+      "fitCategory": "fit_air_mission_demonforce_medium_1"
     },
     {
       "id": "touhou_air_demonforce_medium_2_engine",
@@ -27578,22 +27607,23 @@
       "id": "touhou_air_demonforce_medium_2_protection",
       "name": "巨鸟·妖羽护甲",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 26,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 9.6,
-        "weight": 9.5
+        "weight": 6.84
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_demonforce_medium_2_range",
       "name": "巨鸟·妖力续航器官",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 900,
         "air_agility": 8,
@@ -27602,26 +27632,28 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_demon_range"
+      "iconAsset": "air_demon_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_demonforce_heavy_fighter_equipment_2",
       "name": "巨鸟·巨翼猎空武装",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_demonforce_medium_2",
       "values": {
         "naval_strike_attack": 6,
         "naval_strike_targetting": 10,
         "build_cost_ic": 12.8,
         "air_attack": 60,
-        "weight": 9.5
+        "weight": 7.6
       },
       "resources": {
         "aluminium": 5,
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_demon_heavy"
+      "iconAsset": "air_demon_heavy",
+      "fitCategory": "fit_air_mission_demonforce_medium_2"
     },
     {
       "id": "touhou_air_demonforce_medium_3_engine",
@@ -27643,22 +27675,23 @@
       "id": "touhou_air_demonforce_medium_3_protection",
       "name": "萨玛艾尔·妖羽护甲",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 27.3,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 16.2,
-        "weight": 11.25
+        "weight": 8.1
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_demonforce_medium_3_range",
       "name": "萨玛艾尔·妖力续航器官",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 1080,
         "air_agility": 9,
@@ -27667,19 +27700,20 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_demon_range"
+      "iconAsset": "air_demon_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_demonforce_heavy_fighter_equipment_3",
       "name": "萨玛艾尔·巨翼猎空武装",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_demonforce_medium_3",
       "values": {
         "naval_strike_attack": 9,
         "naval_strike_targetting": 10,
         "build_cost_ic": 21.6,
         "air_attack": 99,
-        "weight": 11.25
+        "weight": 9
       },
       "resources": {
         "steel": 2,
@@ -27687,7 +27721,8 @@
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_demon_heavy"
+      "iconAsset": "air_demon_heavy",
+      "fitCategory": "fit_air_mission_demonforce_medium_3"
     },
     {
       "id": "touhou_air_magic_small_0_engine",
@@ -27709,22 +27744,23 @@
       "id": "touhou_air_magic_small_0_protection",
       "name": "扫把·附魔护罩",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 4.55,
-        "reliability": 0.3,
-        "build_cost_ic": 2.4299999999999997,
-        "weight": 2.75
+        "reliability": 0.15,
+        "build_cost_ic": 2.43,
+        "weight": 1.98
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_magic_small_0_range",
       "name": "扫把·魔力储能组件",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 405,
         "air_agility": 10,
@@ -27733,26 +27769,28 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_magic_fighter_equipment_0",
       "name": "扫把·弹幕投射术式",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_magic_small_0",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
         "build_cost_ic": 3.24,
         "air_attack": 20,
-        "weight": 2.75
+        "weight": 2.2
       },
       "resources": {
         "aluminium": 2,
         "rubber": 1
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_magic_fighter"
+      "iconAsset": "air_magic_fighter",
+      "fitCategory": "fit_air_mission_magic_small_0"
     },
     {
       "id": "touhou_air_magic_small_1_engine",
@@ -27774,22 +27812,23 @@
       "id": "touhou_air_magic_small_1_protection",
       "name": "飞行扫把·附魔护罩",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
-        "air_defence": 5.8500000000000005,
-        "reliability": 0.3,
+        "air_defence": 5.85,
+        "reliability": 0.15,
         "build_cost_ic": 4.05,
-        "weight": 4
+        "weight": 2.88
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_magic_small_1_range",
       "name": "飞行扫把·魔力储能组件",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 486,
         "air_agility": 10.25,
@@ -27798,26 +27837,28 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_magic_fighter_equipment_1",
       "name": "飞行扫把·弹幕投射术式",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_magic_small_1",
       "values": {
         "naval_strike_attack": 2,
         "naval_strike_targetting": 10,
         "build_cost_ic": 5.4,
         "air_attack": 27,
-        "weight": 4
+        "weight": 3.2
       },
       "resources": {
         "aluminium": 3,
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_magic_fighter"
+      "iconAsset": "air_magic_fighter",
+      "fitCategory": "fit_air_mission_magic_small_1"
     },
     {
       "id": "touhou_air_magic_small_2_engine",
@@ -27839,22 +27880,23 @@
       "id": "touhou_air_magic_small_2_protection",
       "name": "附魔扫把·附魔护罩",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
-        "air_defence": 11.700000000000001,
-        "reliability": 0.3,
+        "air_defence": 11.7,
+        "reliability": 0.15,
         "build_cost_ic": 5.25,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_magic_small_2_range",
       "name": "附魔扫把·魔力储能组件",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 570,
         "air_agility": 12.25,
@@ -27863,26 +27905,28 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_magic_fighter_equipment_2",
       "name": "附魔扫把·弹幕投射术式",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_magic_small_2",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
         "build_cost_ic": 7,
         "air_attack": 54,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "aluminium": 3,
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_magic_fighter"
+      "iconAsset": "air_magic_fighter",
+      "fitCategory": "fit_air_mission_magic_small_2"
     },
     {
       "id": "touhou_air_magic_small_3_engine",
@@ -27904,22 +27948,23 @@
       "id": "touhou_air_magic_small_3_protection",
       "name": "魔法扫把·附魔护罩",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 12.35,
-        "reliability": 0.3,
+        "reliability": 0.15,
         "build_cost_ic": 7.05,
-        "weight": 7.5
+        "weight": 5.4
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_magic_small_3_range",
       "name": "魔法扫把·魔力储能组件",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 786,
         "air_agility": 14.5,
@@ -27928,19 +27973,20 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_magic_fighter_equipment_3",
       "name": "魔法扫把·弹幕投射术式",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_magic_small_3",
       "values": {
         "naval_strike_attack": 6,
         "naval_strike_targetting": 10,
         "build_cost_ic": 9.4,
         "air_attack": 72,
-        "weight": 7.5
+        "weight": 6
       },
       "resources": {
         "steel": 1,
@@ -27948,7 +27994,8 @@
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_magic_fighter"
+      "iconAsset": "air_magic_fighter",
+      "fitCategory": "fit_air_mission_magic_small_3"
     },
     {
       "id": "touhou_air_magic_small_5_engine",
@@ -27970,22 +28017,23 @@
       "id": "touhou_air_magic_small_5_protection",
       "name": "强效魔法扫把·附魔护罩",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 14.3,
-        "reliability": 0.3,
+        "reliability": 0.15,
         "build_cost_ic": 10.125,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_magic_small_5_range",
       "name": "强效魔法扫把·魔力储能组件",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 1080,
         "air_agility": 18,
@@ -27994,19 +28042,20 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_magic_jet_fighter_equipment_2",
       "name": "强效魔法扫把·弹幕投射术式",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_magic_small_5",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
         "build_cost_ic": 13.5,
         "air_attack": 80,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "steel": 3,
@@ -28014,7 +28063,8 @@
         "rubber": 1
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_magic_fighter"
+      "iconAsset": "air_magic_fighter",
+      "fitCategory": "fit_air_mission_magic_small_5"
     },
     {
       "id": "touhou_air_magic_medium_0_engine",
@@ -28036,22 +28086,23 @@
       "id": "touhou_air_magic_medium_0_protection",
       "name": "爆炸魔法·附魔护罩",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 2.6,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 6.3,
-        "weight": 4.75
+        "weight": 3.42
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_magic_medium_0_range",
       "name": "爆炸魔法·魔力储能组件",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 540,
         "air_agility": 1.25,
@@ -28060,27 +28111,29 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_magic_tac_bomber_equipment_0",
       "name": "爆炸魔法·爆裂轰击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_magic_medium_0",
       "values": {
         "naval_strike_attack": 5,
         "naval_strike_targetting": 5,
         "build_cost_ic": 8.4,
         "air_attack": 1,
         "air_bombing": 8,
-        "weight": 4.75
+        "weight": 3.8
       },
       "resources": {
         "aluminium": 2,
         "rubber": 1
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_magic_tactical"
+      "iconAsset": "air_magic_tactical",
+      "fitCategory": "fit_air_mission_magic_medium_0"
     },
     {
       "id": "touhou_air_magic_medium_1_engine",
@@ -28102,22 +28155,23 @@
       "id": "touhou_air_magic_medium_1_protection",
       "name": "爆破魔法·附魔护罩",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
-        "air_defence": 3.9000000000000004,
-        "reliability": 0.4,
+        "air_defence": 3.9,
+        "reliability": 0.2,
         "build_cost_ic": 3.75,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_magic_medium_1_range",
       "name": "爆破魔法·魔力储能组件",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 780,
         "air_agility": 2.5,
@@ -28126,20 +28180,21 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_magic_tac_bomber_equipment_1",
       "name": "爆破魔法·爆裂轰击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_magic_medium_1",
       "values": {
         "naval_strike_attack": 10,
         "naval_strike_targetting": 6,
         "build_cost_ic": 5,
         "air_attack": 2,
         "air_ground_attack": 12,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "oil": 1,
@@ -28147,7 +28202,8 @@
         "rubber": 1
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_magic_tactical"
+      "iconAsset": "air_magic_tactical",
+      "fitCategory": "fit_air_mission_magic_medium_1"
     },
     {
       "id": "touhou_air_magic_medium_2_engine",
@@ -28169,22 +28225,23 @@
       "id": "touhou_air_magic_medium_2_protection",
       "name": "爆裂魔法·附魔护罩",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 4.55,
-        "reliability": 0.3,
+        "reliability": 0.15,
         "build_cost_ic": 7.5,
-        "weight": 9.5
+        "weight": 6.84
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_magic_medium_2_range",
       "name": "爆裂魔法·魔力储能组件",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 1080,
         "air_agility": 3,
@@ -28193,20 +28250,21 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_magic_tac_bomber_equipment_2",
       "name": "爆裂魔法·爆裂轰击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_magic_medium_2",
       "values": {
         "naval_strike_attack": 15,
         "naval_strike_targetting": 6,
         "build_cost_ic": 10,
         "air_attack": 3,
         "air_ground_attack": 30,
-        "weight": 9.5
+        "weight": 7.6
       },
       "resources": {
         "tungsten": 1,
@@ -28214,7 +28272,8 @@
         "rubber": 2
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_magic_tactical"
+      "iconAsset": "air_magic_tactical",
+      "fitCategory": "fit_air_mission_magic_medium_2"
     },
     {
       "id": "touhou_air_magic_medium_3_engine",
@@ -28236,22 +28295,23 @@
       "id": "touhou_air_magic_medium_3_protection",
       "name": "极限爆裂魔法·附魔护罩",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 6.5,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 9.75,
-        "weight": 11.25
+        "weight": 8.1
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_magic_medium_3_range",
       "name": "极限爆裂魔法·魔力储能组件",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 1620,
         "air_agility": 3,
@@ -28260,20 +28320,21 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_magic_tac_bomber_equipment_3",
       "name": "极限爆裂魔法·爆裂轰击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_magic_medium_3",
       "values": {
         "naval_strike_attack": 7,
         "naval_strike_targetting": 6,
         "build_cost_ic": 13,
         "air_attack": 4,
         "air_ground_attack": 40,
-        "weight": 11.25
+        "weight": 9
       },
       "resources": {
         "tungsten": 1,
@@ -28281,7 +28342,8 @@
         "rubber": 2
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_magic_tactical"
+      "iconAsset": "air_magic_tactical",
+      "fitCategory": "fit_air_mission_magic_medium_3"
     },
     {
       "id": "touhou_air_magic_medium_4_engine",
@@ -28303,22 +28365,23 @@
       "id": "touhou_air_magic_medium_4_protection",
       "name": "究极爆裂魔法·附魔护罩",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
-        "air_defence": 7.800000000000001,
-        "reliability": 0.4,
+        "air_defence": 7.8,
+        "reliability": 0.2,
         "build_cost_ic": 11.25,
-        "weight": 9.5
+        "weight": 6.84
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_magic_medium_4_range",
       "name": "究极爆裂魔法·魔力储能组件",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 2100,
         "air_agility": 3.75,
@@ -28327,20 +28390,21 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_magic_jet_tac_bomber_equipment_2",
       "name": "究极爆裂魔法·爆裂轰击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_magic_medium_4",
       "values": {
         "naval_strike_attack": 10,
         "naval_strike_targetting": 8,
         "build_cost_ic": 15,
         "air_attack": 5,
         "air_ground_attack": 50,
-        "weight": 9.5
+        "weight": 7.6
       },
       "resources": {
         "aluminium": 3,
@@ -28348,7 +28412,8 @@
         "rubber": 3
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_magic_tactical"
+      "iconAsset": "air_magic_tactical",
+      "fitCategory": "fit_air_mission_magic_medium_4"
     },
     {
       "id": "touhou_air_magic_large_1_engine",
@@ -28370,22 +28435,23 @@
       "id": "touhou_air_magic_large_1_protection",
       "name": "大范围爆炸魔法·附魔护罩",
       "source": "armor_plate_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_shield_large",
       "values": {
         "air_defence": 16.25,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 3.75,
-        "weight": 10
+        "weight": 7.2
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_large"
     },
     {
       "id": "touhou_air_magic_large_1_range",
       "name": "大范围爆炸魔法·魔力储能组件",
       "source": "fuel_tanks_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_range_large",
       "values": {
         "air_range": 1200,
         "air_agility": 2,
@@ -28394,13 +28460,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_large"
     },
     {
       "id": "touhou_air_weapon_magic_strat_bomber_equipment_1",
       "name": "大范围爆炸魔法·广域毁灭术式",
       "source": "large_bomb_bay",
-      "category": "touhou_strat_weapon",
+      "category": "touhou_fit_air_mission_magic_large_1",
       "values": {
         "naval_strike_attack": 1.5,
         "naval_strike_targetting": 0.6,
@@ -28408,7 +28475,7 @@
         "air_attack": 5,
         "air_bombing": 15,
         "air_ground_attack": 15,
-        "weight": 10
+        "weight": 8
       },
       "resources": {
         "tungsten": 1,
@@ -28416,7 +28483,8 @@
         "rubber": 1
       },
       "nativeCategory": "strat_weapon",
-      "iconAsset": "air_magic_strategic"
+      "iconAsset": "air_magic_strategic",
+      "fitCategory": "fit_air_mission_magic_large_1"
     },
     {
       "id": "touhou_air_magic_large_2_engine",
@@ -28438,22 +28506,23 @@
       "id": "touhou_air_magic_large_2_protection",
       "name": "毁灭魔法·附魔护罩",
       "source": "armor_plate_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_shield_large",
       "values": {
         "air_defence": 26,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 7.5,
-        "weight": 16
+        "weight": 11.52
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_large"
     },
     {
       "id": "touhou_air_magic_large_2_range",
       "name": "毁灭魔法·魔力储能组件",
       "source": "fuel_tanks_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_range_large",
       "values": {
         "air_range": 3000,
         "air_agility": 2.5,
@@ -28462,13 +28531,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_large"
     },
     {
       "id": "touhou_air_weapon_magic_strat_bomber_equipment_2",
       "name": "毁灭魔法·广域毁灭术式",
       "source": "large_bomb_bay",
-      "category": "touhou_strat_weapon",
+      "category": "touhou_fit_air_mission_magic_large_2",
       "values": {
         "naval_strike_attack": 1.5,
         "naval_strike_targetting": 0.6,
@@ -28476,7 +28546,7 @@
         "air_attack": 5,
         "air_bombing": 35,
         "air_ground_attack": 35,
-        "weight": 16
+        "weight": 12.8
       },
       "resources": {
         "tungsten": 1,
@@ -28484,7 +28554,8 @@
         "rubber": 2
       },
       "nativeCategory": "strat_weapon",
-      "iconAsset": "air_magic_strategic"
+      "iconAsset": "air_magic_strategic",
+      "fitCategory": "fit_air_mission_magic_large_2"
     },
     {
       "id": "touhou_air_magic_large_3_engine",
@@ -28506,22 +28577,23 @@
       "id": "touhou_air_magic_large_3_protection",
       "name": "极限毁灭魔法·附魔护罩",
       "source": "armor_plate_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_shield_large",
       "values": {
         "air_defence": 27.3,
-        "reliability": 0.3,
+        "reliability": 0.15,
         "build_cost_ic": 9.75,
-        "weight": 18.75
+        "weight": 13.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_large"
     },
     {
       "id": "touhou_air_magic_large_3_range",
       "name": "极限毁灭魔法·魔力储能组件",
       "source": "fuel_tanks_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_range_large",
       "values": {
         "air_range": 4500,
         "air_agility": 3,
@@ -28530,13 +28602,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_large"
     },
     {
       "id": "touhou_air_weapon_magic_strat_bomber_equipment_3",
       "name": "极限毁灭魔法·广域毁灭术式",
       "source": "large_bomb_bay",
-      "category": "touhou_strat_weapon",
+      "category": "touhou_fit_air_mission_magic_large_3",
       "values": {
         "naval_strike_attack": 1.5,
         "naval_strike_targetting": 0.6,
@@ -28544,7 +28617,7 @@
         "air_attack": 5,
         "air_bombing": 80,
         "air_ground_attack": 80,
-        "weight": 18.75
+        "weight": 15
       },
       "resources": {
         "tungsten": 1,
@@ -28552,7 +28625,8 @@
         "rubber": 2
       },
       "nativeCategory": "strat_weapon",
-      "iconAsset": "air_magic_strategic"
+      "iconAsset": "air_magic_strategic",
+      "fitCategory": "fit_air_mission_magic_large_3"
     },
     {
       "id": "touhou_air_magic_large_4_engine",
@@ -28574,22 +28648,23 @@
       "id": "touhou_air_magic_large_4_protection",
       "name": "究极毁灭魔法·附魔护罩",
       "source": "armor_plate_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_shield_large",
       "values": {
         "air_defence": 29.25,
-        "reliability": 0.3,
+        "reliability": 0.15,
         "build_cost_ic": 11.25,
-        "weight": 16
+        "weight": 11.52
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_large"
     },
     {
       "id": "touhou_air_magic_large_4_range",
       "name": "究极毁灭魔法·魔力储能组件",
       "source": "fuel_tanks_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_range_large",
       "values": {
         "air_range": 5400,
         "air_agility": 3,
@@ -28598,13 +28673,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_large"
     },
     {
       "id": "touhou_air_weapon_magic_jet_strat_bomber_equipment_1",
       "name": "究极毁灭魔法·广域毁灭术式",
       "source": "large_bomb_bay",
-      "category": "touhou_strat_weapon",
+      "category": "touhou_fit_air_mission_magic_large_4",
       "values": {
         "naval_strike_attack": 1.5,
         "naval_strike_targetting": 0.6,
@@ -28612,7 +28688,7 @@
         "air_attack": 5,
         "air_bombing": 100,
         "air_ground_attack": 100,
-        "weight": 16
+        "weight": 12.8
       },
       "resources": {
         "tungsten": 1,
@@ -28620,13 +28696,14 @@
         "rubber": 3
       },
       "nativeCategory": "strat_weapon",
-      "iconAsset": "air_magic_strategic"
+      "iconAsset": "air_magic_strategic",
+      "fitCategory": "fit_air_mission_magic_large_4"
     },
     {
       "id": "touhou_air_suicide_puppet_equipment_1_engine",
       "name": "神风人偶·自爆人偶推进组件",
       "source": "engine_1_1x",
-      "category": "touhou_plane_engine_type",
+      "category": "touhou_fit_air_engine_suicide_puppet_equipment_1",
       "values": {
         "maximum_speed": 1800,
         "air_agility": 37.5,
@@ -28636,28 +28713,30 @@
       },
       "resources": {},
       "nativeCategory": "plane_engine_type",
-      "iconAsset": "tank_magic_engine"
+      "iconAsset": "tank_magic_engine",
+      "fitCategory": "fit_air_engine_suicide_puppet_equipment_1"
     },
     {
       "id": "touhou_air_suicide_puppet_equipment_1_protection",
       "name": "神风人偶·自爆人偶防护组件",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_suicide_puppet_equipment_1",
       "values": {
         "air_defence": 97.5,
-        "reliability": 0.45,
+        "reliability": 0.225,
         "build_cost_ic": 15,
-        "weight": 2.75
+        "weight": 1.98
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_protection"
+      "iconAsset": "air_magic_protection",
+      "fitCategory": "fit_air_shield_suicide_puppet_equipment_1"
     },
     {
       "id": "touhou_air_suicide_puppet_equipment_1_range",
       "name": "神风人偶·自爆人偶续航组件",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_suicide_puppet_equipment_1",
       "values": {
         "air_range": 600,
         "air_agility": 37.5,
@@ -28666,13 +28745,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_suicide_puppet_equipment_1"
     },
     {
       "id": "touhou_air_weapon_suicide_puppet_equipment_1",
       "name": "神风人偶·自爆人偶触发符咒",
       "source": "fixed_explosive_charge",
-      "category": "touhou_kamikaze_bomber_weapon",
+      "category": "touhou_fit_air_mission_suicide_puppet_equipment_1",
       "values": {
         "naval_strike_attack": 10,
         "naval_strike_targetting": 50,
@@ -28681,20 +28761,21 @@
         "air_ground_attack": 10,
         "surface_detection": 60,
         "sub_detection": 15,
-        "weight": 2.75
+        "weight": 2.2
       },
       "resources": {
         "steel": 3,
         "aluminium": 1
       },
       "nativeCategory": "kamikaze_bomber_weapon",
-      "iconAsset": "air_puppet_suicide"
+      "iconAsset": "air_puppet_suicide",
+      "fitCategory": "fit_air_mission_suicide_puppet_equipment_1"
     },
     {
       "id": "touhou_air_tengu_fighter_equipment_0_engine",
       "name": "风神之翼·天狗推进组件",
       "source": "engine_1_1x",
-      "category": "touhou_plane_engine_type",
+      "category": "touhou_fit_air_engine_tengu_fighter_equipment_0",
       "values": {
         "maximum_speed": 900,
         "air_agility": 22,
@@ -28704,28 +28785,30 @@
       },
       "resources": {},
       "nativeCategory": "plane_engine_type",
-      "iconAsset": "air_demon_engine"
+      "iconAsset": "air_demon_engine",
+      "fitCategory": "fit_air_engine_tengu_fighter_equipment_0"
     },
     {
       "id": "touhou_air_tengu_fighter_equipment_0_protection",
       "name": "风神之翼·天狗防护组件",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_tengu_fighter_equipment_0",
       "values": {
         "air_defence": 24.7,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 7.5,
-        "weight": 2.75
+        "weight": 1.98
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_demon_protection"
+      "iconAsset": "air_demon_protection",
+      "fitCategory": "fit_air_shield_tengu_fighter_equipment_0"
     },
     {
       "id": "touhou_air_tengu_fighter_equipment_0_range",
       "name": "风神之翼·天狗续航组件",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_tengu_fighter_equipment_0",
       "values": {
         "air_range": 300,
         "air_agility": 22,
@@ -28734,19 +28817,20 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_tengu_fighter_equipment_0"
     },
     {
       "id": "touhou_air_weapon_tengu_fighter_equipment_0",
       "name": "风神之翼·天狗羽扇弹幕",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_tengu_fighter_equipment_0",
       "values": {
         "naval_strike_attack": 7,
         "naval_strike_targetting": 1,
         "build_cost_ic": 10,
         "air_attack": 62,
-        "weight": 2.75
+        "weight": 2.2
       },
       "resources": {
         "aluminium": 3,
@@ -28754,13 +28838,14 @@
         "rubber": 1
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_tengu_weapon"
+      "iconAsset": "air_tengu_weapon",
+      "fitCategory": "fit_air_mission_tengu_fighter_equipment_0"
     },
     {
       "id": "touhou_air_cas_boli_equipment_0_engine",
       "name": "现世阴阳玉·博丽推进组件",
       "source": "engine_1_1x",
-      "category": "touhou_plane_engine_type",
+      "category": "touhou_fit_air_engine_cas_boli_equipment_0",
       "values": {
         "maximum_speed": 420,
         "air_agility": 12.5,
@@ -28770,28 +28855,30 @@
       },
       "resources": {},
       "nativeCategory": "plane_engine_type",
-      "iconAsset": "air_wakan_engine"
+      "iconAsset": "air_wakan_engine",
+      "fitCategory": "fit_air_engine_cas_boli_equipment_0"
     },
     {
       "id": "touhou_air_cas_boli_equipment_0_protection",
       "name": "现世阴阳玉·博丽防护组件",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_cas_boli_equipment_0",
       "values": {
         "air_defence": 27.3,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 7.5,
-        "weight": 2.75
+        "weight": 1.98
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_cas_boli_equipment_0"
     },
     {
       "id": "touhou_air_cas_boli_equipment_0_range",
       "name": "现世阴阳玉·博丽续航组件",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_cas_boli_equipment_0",
       "values": {
         "air_range": 300,
         "air_agility": 12.5,
@@ -28800,33 +28887,35 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_cas_boli_equipment_0"
     },
     {
       "id": "touhou_air_weapon_cas_boli_equipment_0",
       "name": "现世阴阳玉·博丽驱魔支援阵",
       "source": "bomb_locks",
-      "category": "touhou_cas_weapon",
+      "category": "touhou_fit_air_mission_cas_boli_equipment_0",
       "values": {
         "naval_strike_attack": 25,
         "naval_strike_targetting": 1.5,
         "build_cost_ic": 10,
         "air_attack": 38,
         "air_ground_attack": 55,
-        "weight": 2.75
+        "weight": 2.2
       },
       "resources": {
         "aluminium": 3,
         "rubber": 2
       },
       "nativeCategory": "cas_weapon",
-      "iconAsset": "air_boli_weapon"
+      "iconAsset": "air_boli_weapon",
+      "fitCategory": "fit_air_mission_cas_boli_equipment_0"
     },
     {
       "id": "touhou_air_desires_equipment_0_engine",
       "name": "诡道符咒·欲望推进组件",
       "source": "engine_2_4x",
-      "category": "touhou_quad_large_plane_engine_type",
+      "category": "touhou_fit_air_engine_desires_equipment_0",
       "values": {
         "maximum_speed": 660,
         "air_agility": 25,
@@ -28836,28 +28925,30 @@
       },
       "resources": {},
       "nativeCategory": "quad_large_plane_engine_type",
-      "iconAsset": "air_wakan_engine"
+      "iconAsset": "air_wakan_engine",
+      "fitCategory": "fit_air_engine_desires_equipment_0"
     },
     {
       "id": "touhou_air_desires_equipment_0_protection",
       "name": "诡道符咒·欲望防护组件",
       "source": "armor_plate_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_shield_desires_equipment_0",
       "values": {
         "air_defence": 45.5,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 9,
-        "weight": 10
+        "weight": 7.2
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_desires_equipment_0"
     },
     {
       "id": "touhou_air_desires_equipment_0_range",
       "name": "诡道符咒·欲望续航组件",
       "source": "fuel_tanks_large",
-      "category": "touhou_plane_special_module_large",
+      "category": "touhou_fit_air_range_desires_equipment_0",
       "values": {
         "air_range": 1080,
         "air_agility": 25,
@@ -28866,20 +28957,21 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_large",
-      "iconAsset": "air_magic_range"
+      "iconAsset": "air_magic_range",
+      "fitCategory": "fit_air_range_desires_equipment_0"
     },
     {
       "id": "touhou_air_weapon_desires_equipment_0",
       "name": "诡道符咒·欲望能量轰击阵列",
       "source": "large_bomb_bay",
-      "category": "touhou_strat_weapon",
+      "category": "touhou_fit_air_mission_desires_equipment_0",
       "values": {
         "naval_strike_attack": 35,
         "naval_strike_targetting": 1,
         "build_cost_ic": 12,
         "air_attack": 120,
         "air_bombing": 85,
-        "weight": 10
+        "weight": 8
       },
       "resources": {
         "aluminium": 3,
@@ -28887,7 +28979,8 @@
         "rubber": 2
       },
       "nativeCategory": "strat_weapon",
-      "iconAsset": "air_desires_weapon"
+      "iconAsset": "air_desires_weapon",
+      "fitCategory": "fit_air_mission_desires_equipment_0"
     },
     {
       "id": "touhou_air_wakan_small_0_engine",
@@ -28909,22 +29002,23 @@
       "id": "touhou_air_wakan_small_0_protection",
       "name": "起风·护身符阵",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 5.2,
-        "reliability": 0.4,
-        "build_cost_ic": 2.6999999999999997,
-        "weight": 2.75
+        "reliability": 0.2,
+        "build_cost_ic": 2.7,
+        "weight": 1.98
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_wakan_small_0_range",
       "name": "起风·灵力导引阵列",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 450,
         "air_agility": 10,
@@ -28933,26 +29027,28 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_wakan_fighter_equipment_0",
       "name": "起风·御风切割阵列",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_wakan_small_0",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
         "build_cost_ic": 3.6,
         "air_attack": 20,
-        "weight": 2.75
+        "weight": 2.2
       },
       "resources": {
         "aluminium": 3,
         "rubber": 2
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_wakan_fighter"
+      "iconAsset": "air_wakan_fighter",
+      "fitCategory": "fit_air_mission_wakan_small_0"
     },
     {
       "id": "touhou_air_wakan_small_1_engine",
@@ -28974,22 +29070,23 @@
       "id": "touhou_air_wakan_small_1_protection",
       "name": "强风·护身符阵",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 5.2,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 4.5,
-        "weight": 4
+        "weight": 2.88
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_wakan_small_1_range",
       "name": "强风·灵力导引阵列",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 540,
         "air_agility": 7.5,
@@ -28998,13 +29095,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_wakan_fighter_equipment_1",
       "name": "强风·御风切割阵列",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_wakan_small_1",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
@@ -29012,20 +29110,21 @@
         "maximum_speed": 15,
         "air_agility": 15,
         "air_attack": 30,
-        "weight": 4
+        "weight": 3.2
       },
       "resources": {
         "aluminium": 3,
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_wakan_fighter"
+      "iconAsset": "air_wakan_fighter",
+      "fitCategory": "fit_air_mission_wakan_small_1"
     },
     {
       "id": "touhou_air_weapon_wakan_CAS_equipment_1",
       "name": "惊雷·雷击投射阵列",
       "source": "bomb_locks",
-      "category": "touhou_cas_weapon",
+      "category": "touhou_fit_air_mission_wakan_small_1",
       "values": {
         "naval_strike_attack": 16,
         "naval_strike_targetting": 5,
@@ -29037,14 +29136,15 @@
         "air_defence": 7,
         "surface_detection": 6,
         "sub_detection": 12,
-        "weight": 4
+        "weight": 3.2
       },
       "resources": {
         "aluminium": 3,
         "rubber": 2
       },
       "nativeCategory": "cas_weapon",
-      "iconAsset": "air_wakan_cas"
+      "iconAsset": "air_wakan_cas",
+      "fitCategory": "fit_air_mission_wakan_small_1"
     },
     {
       "id": "touhou_air_wakan_small_2_engine",
@@ -29066,22 +29166,23 @@
       "id": "touhou_air_wakan_small_2_protection",
       "name": "狂风·护身符阵",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 6.5,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 6,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_wakan_small_2_range",
       "name": "狂风·灵力导引阵列",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 648,
         "air_agility": 8.75,
@@ -29090,13 +29191,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_wakan_fighter_equipment_2",
       "name": "狂风·御风切割阵列",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_wakan_small_2",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
@@ -29105,7 +29207,7 @@
         "air_agility": 19,
         "air_attack": 60,
         "air_defence": 10,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "steel": 1,
@@ -29113,13 +29215,14 @@
         "rubber": 1
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_wakan_fighter"
+      "iconAsset": "air_wakan_fighter",
+      "fitCategory": "fit_air_mission_wakan_small_2"
     },
     {
       "id": "touhou_air_weapon_wakan_CAS_equipment_2",
       "name": "狂雷·雷击投射阵列",
       "source": "bomb_locks",
-      "category": "touhou_cas_weapon",
+      "category": "touhou_fit_air_mission_wakan_small_2",
       "values": {
         "naval_strike_attack": 20,
         "naval_strike_targetting": 9,
@@ -29130,7 +29233,7 @@
         "air_attack": 18,
         "surface_detection": 12,
         "sub_detection": 24,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "steel": 1,
@@ -29138,7 +29241,8 @@
         "rubber": 2
       },
       "nativeCategory": "cas_weapon",
-      "iconAsset": "air_wakan_cas"
+      "iconAsset": "air_wakan_cas",
+      "fitCategory": "fit_air_mission_wakan_small_2"
     },
     {
       "id": "touhou_air_wakan_small_3_engine",
@@ -29160,22 +29264,23 @@
       "id": "touhou_air_wakan_small_3_protection",
       "name": "飓风·护身符阵",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
-        "air_defence": 7.800000000000001,
-        "reliability": 0.4,
+        "air_defence": 7.8,
+        "reliability": 0.2,
         "build_cost_ic": 8.1,
-        "weight": 7.5
+        "weight": 5.4
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_wakan_small_3_range",
       "name": "飓风·灵力导引阵列",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 870,
         "air_agility": 10,
@@ -29184,13 +29289,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_wakan_fighter_equipment_3",
       "name": "飓风·御风切割阵列",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_wakan_small_3",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
@@ -29199,7 +29305,7 @@
         "air_agility": 14,
         "air_attack": 81,
         "air_defence": 9,
-        "weight": 7.5
+        "weight": 6
       },
       "resources": {
         "steel": 1,
@@ -29207,13 +29313,14 @@
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_wakan_fighter"
+      "iconAsset": "air_wakan_fighter",
+      "fitCategory": "fit_air_mission_wakan_small_3"
     },
     {
       "id": "touhou_air_weapon_wakan_CAS_equipment_3",
       "name": "万雷·雷击投射阵列",
       "source": "bomb_locks",
-      "category": "touhou_cas_weapon",
+      "category": "touhou_fit_air_mission_wakan_small_3",
       "values": {
         "naval_strike_attack": 25,
         "naval_strike_targetting": 12,
@@ -29224,7 +29331,7 @@
         "air_attack": 30,
         "surface_detection": 20,
         "sub_detection": 40,
-        "weight": 7.5
+        "weight": 6
       },
       "resources": {
         "steel": 1,
@@ -29232,7 +29339,8 @@
         "rubber": 1
       },
       "nativeCategory": "cas_weapon",
-      "iconAsset": "air_wakan_cas"
+      "iconAsset": "air_wakan_cas",
+      "fitCategory": "fit_air_mission_wakan_small_3"
     },
     {
       "id": "touhou_air_wakan_small_5_engine",
@@ -29254,22 +29362,23 @@
       "id": "touhou_air_wakan_small_5_protection",
       "name": "天龙卷·护身符阵",
       "source": "armor_plate_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_shield_small",
       "values": {
         "air_defence": 16.25,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 12,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_small"
     },
     {
       "id": "touhou_air_wakan_small_5_range",
       "name": "天龙卷·灵力导引阵列",
       "source": "fuel_tanks_small",
-      "category": "touhou_plane_special_module_small",
+      "category": "touhou_fit_air_range_small",
       "values": {
         "air_range": 1200,
         "air_agility": 20,
@@ -29278,19 +29387,20 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_small",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_small"
     },
     {
       "id": "touhou_air_weapon_wakan_jet_fighter_equipment_2",
       "name": "天龙卷·御风切割阵列",
       "source": "light_mg_2x",
-      "category": "touhou_fighter_weapon",
+      "category": "touhou_fit_air_mission_wakan_small_5",
       "values": {
         "naval_strike_attack": 1,
         "naval_strike_targetting": 10,
         "build_cost_ic": 16,
         "air_attack": 100,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "tungsten": 3,
@@ -29299,7 +29409,8 @@
         "rubber": 3
       },
       "nativeCategory": "fighter_weapon",
-      "iconAsset": "air_wakan_fighter"
+      "iconAsset": "air_wakan_fighter",
+      "fitCategory": "fit_air_mission_wakan_small_5"
     },
     {
       "id": "touhou_air_wakan_medium_0_engine",
@@ -29321,22 +29432,23 @@
       "id": "touhou_air_wakan_medium_0_protection",
       "name": "天火·护身符阵",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 9.75,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 5.25,
-        "weight": 4.75
+        "weight": 3.42
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_wakan_medium_0_range",
       "name": "天火·灵力导引阵列",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 840,
         "air_agility": 3.2,
@@ -29345,13 +29457,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_wakan_tac_bomber_equipment_0",
       "name": "天火·天火降击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_wakan_medium_0",
       "values": {
         "naval_strike_attack": 3,
         "naval_strike_targetting": 6,
@@ -29359,14 +29472,15 @@
         "air_attack": 5,
         "air_bombing": 8,
         "air_ground_attack": 3,
-        "weight": 4.75
+        "weight": 3.8
       },
       "resources": {
         "aluminium": 2,
         "rubber": 1
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_wakan_tactical"
+      "iconAsset": "air_wakan_tactical",
+      "fitCategory": "fit_air_mission_wakan_medium_0"
     },
     {
       "id": "touhou_air_wakan_medium_1_engine",
@@ -29388,22 +29502,23 @@
       "id": "touhou_air_wakan_medium_1_protection",
       "name": "天火击·护身符阵",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
-        "air_defence": 11.700000000000001,
-        "reliability": 0.4,
+        "air_defence": 11.7,
+        "reliability": 0.2,
         "build_cost_ic": 5.55,
-        "weight": 6.25
+        "weight": 4.5
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_wakan_medium_1_range",
       "name": "天火击·灵力导引阵列",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 1440,
         "air_agility": 4,
@@ -29412,13 +29527,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_wakan_tac_bomber_equipment_1",
       "name": "天火击·天火降击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_wakan_medium_1",
       "values": {
         "naval_strike_attack": 6.4,
         "naval_strike_targetting": 6,
@@ -29426,14 +29542,15 @@
         "air_attack": 8,
         "air_bombing": 9.6,
         "air_ground_attack": 6,
-        "weight": 6.25
+        "weight": 5
       },
       "resources": {
         "aluminium": 3,
         "rubber": 1
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_wakan_tactical"
+      "iconAsset": "air_wakan_tactical",
+      "fitCategory": "fit_air_mission_wakan_medium_1"
     },
     {
       "id": "touhou_air_wakan_medium_2_engine",
@@ -29455,22 +29572,23 @@
       "id": "touhou_air_wakan_medium_2_protection",
       "name": "天火坠·护身符阵",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 13.65,
-        "reliability": 0.4,
+        "reliability": 0.2,
         "build_cost_ic": 5.85,
-        "weight": 9.5
+        "weight": 6.84
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_wakan_medium_2_range",
       "name": "天火坠·灵力导引阵列",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 1500,
         "air_agility": 5,
@@ -29479,13 +29597,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_wakan_tac_bomber_equipment_2",
       "name": "天火坠·天火降击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_wakan_medium_2",
       "values": {
         "naval_strike_attack": 9.6,
         "naval_strike_targetting": 6,
@@ -29493,14 +29612,15 @@
         "air_attack": 13,
         "air_bombing": 11.2,
         "air_ground_attack": 10,
-        "weight": 9.5
+        "weight": 7.6
       },
       "resources": {
         "aluminium": 3,
         "rubber": 1
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_wakan_tactical"
+      "iconAsset": "air_wakan_tactical",
+      "fitCategory": "fit_air_mission_wakan_medium_2"
     },
     {
       "id": "touhou_air_wakan_medium_3_engine",
@@ -29522,22 +29642,23 @@
       "id": "touhou_air_wakan_medium_3_protection",
       "name": "天火雨·护身符阵",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
-        "air_defence": 15.600000000000001,
-        "reliability": 0.4,
-        "build_cost_ic": 6.1499999999999995,
-        "weight": 11.25
+        "air_defence": 15.6,
+        "reliability": 0.2,
+        "build_cost_ic": 6.15,
+        "weight": 8.1
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_wakan_medium_3_range",
       "name": "天火雨·灵力导引阵列",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 1800,
         "air_agility": 6,
@@ -29546,13 +29667,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_wakan_tac_bomber_equipment_3",
       "name": "天火雨·天火降击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_wakan_medium_3",
       "values": {
         "naval_strike_attack": 12,
         "naval_strike_targetting": 6,
@@ -29560,14 +29682,15 @@
         "air_attack": 20,
         "air_bombing": 12.8,
         "air_ground_attack": 15,
-        "weight": 11.25
+        "weight": 9
       },
       "resources": {
         "aluminium": 4,
         "rubber": 1
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_wakan_tactical"
+      "iconAsset": "air_wakan_tactical",
+      "fitCategory": "fit_air_mission_wakan_medium_3"
     },
     {
       "id": "touhou_air_wakan_medium_4_engine",
@@ -29589,22 +29712,23 @@
       "id": "touhou_air_wakan_medium_4_protection",
       "name": "天地异变·护身符阵",
       "source": "armor_plate_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_shield_medium",
       "values": {
         "air_defence": 18.2,
-        "reliability": 0.4,
-        "build_cost_ic": 7.199999999999999,
-        "weight": 9.5
+        "reliability": 0.2,
+        "build_cost_ic": 7.2,
+        "weight": 6.84
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_protection"
+      "iconAsset": "air_wakan_protection",
+      "fitCategory": "fit_air_shield_medium"
     },
     {
       "id": "touhou_air_wakan_medium_4_range",
       "name": "天地异变·灵力导引阵列",
       "source": "fuel_tanks_medium",
-      "category": "touhou_plane_special_module_medium",
+      "category": "touhou_fit_air_range_medium",
       "values": {
         "air_range": 3000,
         "air_agility": 11.4,
@@ -29613,13 +29737,14 @@
       },
       "resources": {},
       "nativeCategory": "plane_special_module_medium",
-      "iconAsset": "air_wakan_range"
+      "iconAsset": "air_wakan_range",
+      "fitCategory": "fit_air_range_medium"
     },
     {
       "id": "touhou_air_weapon_wakan_jet_tac_bomber_equipment_2",
       "name": "天地异变·天火降击术式",
       "source": "medium_bomb_bay",
-      "category": "touhou_tac_weapon",
+      "category": "touhou_fit_air_mission_wakan_medium_4",
       "values": {
         "naval_strike_attack": 12,
         "naval_strike_targetting": 6,
@@ -29627,7 +29752,7 @@
         "air_attack": 22,
         "air_bombing": 16,
         "air_ground_attack": 20,
-        "weight": 9.5
+        "weight": 7.6
       },
       "resources": {
         "aluminium": 3,
@@ -29635,7 +29760,8 @@
         "rubber": 1
       },
       "nativeCategory": "tac_weapon",
-      "iconAsset": "air_wakan_tactical"
+      "iconAsset": "air_wakan_tactical",
+      "fitCategory": "fit_air_mission_wakan_medium_4"
     },
     {
       "id": "touhou_air_optional_magic_shield_small",

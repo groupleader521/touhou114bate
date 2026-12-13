@@ -15,14 +15,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 1
-		build_cost_ic = 10.5
+		build_cost_ic = 10.2
 		reliability = 0.28
-		armor_value = 19.25
-		hardness = 0.1
+		armor_value = 37
+		hardness = 0.95
 		lend_lease_cost = 14
 		manpower = 0
-		defense = 0.5
-		breakthrough = 0.5
+		defense = 4.5
+		breakthrough = 16.2
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -76,6 +76,7 @@ equipments = {
 					touhou_tank_light_turret_type
 					touhou_tank_medium_turret_type
 					touhou_tank_heavy_turret_type
+					touhou_fit_control_demonforce_heavy_1
 				}
 			}
 			main_armament_slot = {
@@ -214,14 +215,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 1.25
-		build_cost_ic = 12.6
+		build_cost_ic = 12.24
 		reliability = 0.28
-		armor_value = 24.5
-		hardness = 0.1
+		armor_value = 93
+		hardness = 0.95
 		lend_lease_cost = 14
 		manpower = 0
-		defense = 0.75
-		breakthrough = 0.75
+		defense = 9.75
+		breakthrough = 23.4
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -275,6 +276,7 @@ equipments = {
 					touhou_tank_light_turret_type
 					touhou_tank_medium_turret_type
 					touhou_tank_heavy_turret_type
+					touhou_fit_control_demonforce_heavy_2
 				}
 			}
 			main_armament_slot = {
@@ -413,14 +415,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 1.5
-		build_cost_ic = 12.6
+		build_cost_ic = 12.24
 		reliability = 0.28
-		armor_value = 31.5
-		hardness = 0.1
+		armor_value = 126
+		hardness = 0.95
 		lend_lease_cost = 14
 		manpower = 0
-		defense = 0.875
-		breakthrough = 0.9
+		defense = 12.375
+		breakthrough = 27
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -474,6 +476,7 @@ equipments = {
 					touhou_tank_light_turret_type
 					touhou_tank_medium_turret_type
 					touhou_tank_heavy_turret_type
+					touhou_fit_control_demonforce_heavy_3
 				}
 			}
 			main_armament_slot = {
@@ -612,14 +615,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 1
-		build_cost_ic = 35
+		build_cost_ic = 34
 		reliability = 0.24
-		armor_value = 56
-		hardness = 0.1
+		armor_value = 114
+		hardness = 0.98
 		lend_lease_cost = 15
 		manpower = 0
-		defense = 0.875
-		breakthrough = 0.9
+		defense = 9.375
+		breakthrough = 25.65
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -669,6 +672,7 @@ equipments = {
 				allowed_module_categories = {
 					tank_super_heavy_turret_type
 					touhou_tank_super_heavy_turret_type
+					touhou_fit_control_demonforce_super_heavy_1
 				}
 			}
 			main_armament_slot = {
@@ -805,14 +809,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 2
-		build_cost_ic = 2.45
+		build_cost_ic = 2.38
 		reliability = 0.32
-		hardness = 0.1
-		armor_value = 2.8
+		hardness = 0.8
+		armor_value = 13.2
 		lend_lease_cost = 10
 		manpower = 0
-		defense = 0.55
-		breakthrough = 0.5
+		defense = 2.35
+		breakthrough = 11.25
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -861,6 +865,7 @@ equipments = {
 				allowed_module_categories = {
 					tank_light_turret_type
 					touhou_tank_light_turret_type
+					touhou_fit_control_magic_light_1
 				}
 			}
 			main_armament_slot = {
@@ -1009,14 +1014,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 2.5
-		build_cost_ic = 2.975
+		build_cost_ic = 2.89
 		reliability = 0.32
-		hardness = 0.1
-		armor_value = 4.2
+		hardness = 0.8
+		armor_value = 22.8
 		lend_lease_cost = 10
 		manpower = 0
-		defense = 0.75
-		breakthrough = 0.75
+		defense = 3.75
+		breakthrough = 13.5
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -1066,6 +1071,7 @@ equipments = {
 				allowed_module_categories = {
 					tank_light_turret_type
 					touhou_tank_light_turret_type
+					touhou_fit_control_magic_light_2
 				}
 			}
 			main_armament_slot = {
@@ -1214,14 +1220,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 3
-		build_cost_ic = 2.975
+		build_cost_ic = 2.89
 		reliability = 0.32
-		hardness = 0.1
-		armor_value = 7.35
+		hardness = 0.8
+		armor_value = 37.4
 		lend_lease_cost = 10
 		manpower = 0
-		defense = 1.125
-		breakthrough = 1.2
+		defense = 8.625
+		breakthrough = 16.2
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -1271,6 +1277,7 @@ equipments = {
 				allowed_module_categories = {
 					tank_light_turret_type
 					touhou_tank_light_turret_type
+					touhou_fit_control_magic_light_3
 				}
 			}
 			main_armament_slot = {
@@ -1419,14 +1426,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 1.5
-		build_cost_ic = 4.9
+		build_cost_ic = 4.76
 		reliability = 0.32
-		armor_value = 16.45
-		hardness = 0.1
+		armor_value = 36.8
+		hardness = 0.85
 		lend_lease_cost = 12
 		manpower = 0
-		defense = 0.75625
-		breakthrough = 0.75
+		defense = 9.73125
+		breakthrough = 22.5
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -1477,6 +1484,7 @@ equipments = {
 					tank_medium_turret_type
 					touhou_tank_light_turret_type
 					touhou_tank_medium_turret_type
+					touhou_fit_control_magic_medium_1
 				}
 			}
 			main_armament_slot = {
@@ -1623,14 +1631,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 2
-		build_cost_ic = 6.125
+		build_cost_ic = 5.95
 		reliability = 0.32
-		armor_value = 19.25
-		hardness = 0.1
+		armor_value = 42
+		hardness = 0.85
 		lend_lease_cost = 12
 		manpower = 0
-		defense = 0.89375
-		breakthrough = 1
+		defense = 13.31875
+		breakthrough = 32
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -1682,6 +1690,7 @@ equipments = {
 					tank_medium_turret_type
 					touhou_tank_light_turret_type
 					touhou_tank_medium_turret_type
+					touhou_fit_control_magic_medium_2
 				}
 			}
 			main_armament_slot = {
@@ -1828,14 +1837,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 2.5
-		build_cost_ic = 6.125
+		build_cost_ic = 5.95
 		reliability = 0.32
-		armor_value = 22.75
-		hardness = 0.1
+		armor_value = 76
+		hardness = 0.85
 		lend_lease_cost = 12
 		manpower = 0
-		defense = 1.1
-		breakthrough = 1.155
+		defense = 20.7
+		breakthrough = 44.5
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -1888,6 +1897,7 @@ equipments = {
 					tank_medium_turret_type
 					touhou_tank_light_turret_type
 					touhou_tank_medium_turret_type
+					touhou_fit_control_magic_medium_3
 				}
 			}
 			main_armament_slot = {
@@ -2034,14 +2044,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 3
-		build_cost_ic = 12.25
+		build_cost_ic = 11.9
 		reliability = 0.36
-		armor_value = 35
-		hardness = 0.1
+		armor_value = 90
+		hardness = 1
 		lend_lease_cost = 14
 		manpower = 0
-		defense = 1
-		breakthrough = 1
+		defense = 33
+		breakthrough = 47
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -2098,6 +2108,7 @@ equipments = {
 					touhou_tank_medium_turret_type
 					touhou_tank_heavy_turret_type
 					touhou_tank_modern_turret_type
+					touhou_fit_control_magic_modern_1
 				}
 			}
 			main_armament_slot = {
@@ -2226,14 +2237,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 1.5
-		build_cost_ic = 112
+		build_cost_ic = 108.8
 		reliability = 0.16
-		armor_value = 21
-		hardness = 0.1
+		armor_value = 24
+		hardness = 1
 		lend_lease_cost = 15
 		manpower = 0
 		defense = 7.5
-		breakthrough = 15
+		breakthrough = 13.5
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -2289,42 +2300,31 @@ equipments = {
 			turret_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_light_turret_type
-					tank_medium_turret_type
-					tank_heavy_turret_type
-					touhou_tank_light_turret_type
-					touhou_tank_medium_turret_type
-					touhou_tank_heavy_turret_type
+					touhou_fit_control_goliath_1
 				}
 			}
 			main_armament_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_small_main_armament
-					tank_flamethrower
-					touhou_tank_small_main_armament
-					touhou_tank_flamethrower
+					touhou_fit_mount_goliath_1
 				}
 			}
 			suspension_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_suspension_type
-					touhou_tank_suspension_type
+					touhou_fit_suspension_goliath_1
 				}
 			}
 			armor_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_armor_type
-					touhou_tank_armor_type
+					touhou_fit_armor_goliath_1
 				}
 			}
 			engine_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_engine_type
-					touhou_tank_engine_type
+					touhou_fit_engine_goliath_1
 				}
 			}
 			special_type_slot_1 = {
@@ -2433,14 +2433,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 2
-		build_cost_ic = 140
+		build_cost_ic = 136
 		reliability = 0.2
-		armor_value = 42
-		hardness = 0.1
+		armor_value = 48
+		hardness = 1
 		lend_lease_cost = 15
 		manpower = 0
 		defense = 12.5
-		breakthrough = 25
+		breakthrough = 22.5
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -2496,42 +2496,31 @@ equipments = {
 			turret_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_light_turret_type
-					tank_medium_turret_type
-					tank_heavy_turret_type
-					touhou_tank_light_turret_type
-					touhou_tank_medium_turret_type
-					touhou_tank_heavy_turret_type
+					touhou_fit_control_goliath_2
 				}
 			}
 			main_armament_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_small_main_armament
-					tank_flamethrower
-					touhou_tank_small_main_armament
-					touhou_tank_flamethrower
+					touhou_fit_mount_goliath_2
 				}
 			}
 			suspension_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_suspension_type
-					touhou_tank_suspension_type
+					touhou_fit_suspension_goliath_2
 				}
 			}
 			armor_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_armor_type
-					touhou_tank_armor_type
+					touhou_fit_armor_goliath_2
 				}
 			}
 			engine_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_engine_type
-					touhou_tank_engine_type
+					touhou_fit_engine_goliath_2
 				}
 			}
 			special_type_slot_1 = {
@@ -2640,14 +2629,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 2.5
-		build_cost_ic = 168
+		build_cost_ic = 163.2
 		reliability = 0.32
-		armor_value = 42
-		hardness = 0.1
+		armor_value = 48
+		hardness = 1
 		lend_lease_cost = 15
 		manpower = 0
 		defense = 15
-		breakthrough = 30
+		breakthrough = 27
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -2703,42 +2692,31 @@ equipments = {
 			turret_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_light_turret_type
-					tank_medium_turret_type
-					tank_heavy_turret_type
-					touhou_tank_light_turret_type
-					touhou_tank_medium_turret_type
-					touhou_tank_heavy_turret_type
+					touhou_fit_control_goliath_3
 				}
 			}
 			main_armament_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_small_main_armament
-					tank_flamethrower
-					touhou_tank_small_main_armament
-					touhou_tank_flamethrower
+					touhou_fit_mount_goliath_3
 				}
 			}
 			suspension_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_suspension_type
-					touhou_tank_suspension_type
+					touhou_fit_suspension_goliath_3
 				}
 			}
 			armor_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_armor_type
-					touhou_tank_armor_type
+					touhou_fit_armor_goliath_3
 				}
 			}
 			engine_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_engine_type
-					touhou_tank_engine_type
+					touhou_fit_engine_goliath_3
 				}
 			}
 			special_type_slot_1 = {
@@ -2847,14 +2825,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 3
-		build_cost_ic = 210
+		build_cost_ic = 204
 		reliability = 0.4
-		armor_value = 63
-		hardness = 0.1
+		armor_value = 72
+		hardness = 1
 		lend_lease_cost = 15
 		manpower = 0
 		defense = 18.75
-		breakthrough = 37.5
+		breakthrough = 34.5
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -2910,42 +2888,31 @@ equipments = {
 			turret_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_light_turret_type
-					tank_medium_turret_type
-					tank_heavy_turret_type
-					touhou_tank_light_turret_type
-					touhou_tank_medium_turret_type
-					touhou_tank_heavy_turret_type
+					touhou_fit_control_goliath_4
 				}
 			}
 			main_armament_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_small_main_armament
-					tank_flamethrower
-					touhou_tank_small_main_armament
-					touhou_tank_flamethrower
+					touhou_fit_mount_goliath_4
 				}
 			}
 			suspension_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_suspension_type
-					touhou_tank_suspension_type
+					touhou_fit_suspension_goliath_4
 				}
 			}
 			armor_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_armor_type
-					touhou_tank_armor_type
+					touhou_fit_armor_goliath_4
 				}
 			}
 			engine_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_engine_type
-					touhou_tank_engine_type
+					touhou_fit_engine_goliath_4
 				}
 			}
 			special_type_slot_1 = {
@@ -3054,14 +3021,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 1
-		build_cost_ic = 5.25
+		build_cost_ic = 5.1
 		reliability = 0.34
-		armor_value = 42
-		hardness = 0.1
+		armor_value = 48
+		hardness = 0.5
 		lend_lease_cost = 3
 		manpower = 0
 		defense = 3
-		breakthrough = 4
+		breakthrough = 3.6
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -3106,42 +3073,31 @@ equipments = {
 			turret_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_light_turret_type
-					tank_medium_turret_type
-					tank_heavy_turret_type
-					touhou_tank_light_turret_type
-					touhou_tank_medium_turret_type
-					touhou_tank_heavy_turret_type
+					touhou_fit_control_oni_champion_0
 				}
 			}
 			main_armament_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_small_main_armament
-					tank_flamethrower
-					touhou_tank_small_main_armament
-					touhou_tank_flamethrower
+					touhou_fit_mount_oni_champion_0
 				}
 			}
 			suspension_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_suspension_type
-					touhou_tank_suspension_type
+					touhou_fit_suspension_oni_champion_0
 				}
 			}
 			armor_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_armor_type
-					touhou_tank_armor_type
+					touhou_fit_armor_oni_champion_0
 				}
 			}
 			engine_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_engine_type
-					touhou_tank_engine_type
+					touhou_fit_engine_oni_champion_0
 				}
 			}
 			special_type_slot_1 = {
@@ -3250,14 +3206,14 @@ equipments = {
 		}
 		fuel_consumption = 0
 		maximum_speed = 0.25
-		build_cost_ic = 0.35
+		build_cost_ic = 0.34
 		reliability = 0.2
-		armor_value = 0.35
-		hardness = 0.1
+		armor_value = 0.4
+		hardness = 1
 		lend_lease_cost = 1
 		manpower = 0
 		defense = 0.25
-		breakthrough = 0.5
+		breakthrough = 0.45
 		soft_attack = 0
 		hard_attack = 0
 		ap_attack = 0
@@ -3300,40 +3256,31 @@ equipments = {
 			turret_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_light_turret_type
-					tank_medium_turret_type
-					touhou_tank_light_turret_type
-					touhou_tank_medium_turret_type
+					touhou_fit_control_evil_armor_0
 				}
 			}
 			main_armament_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_small_main_armament
-					tank_flamethrower
-					touhou_tank_small_main_armament
-					touhou_tank_flamethrower
+					touhou_fit_mount_evil_armor_0
 				}
 			}
 			suspension_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_suspension_type
-					touhou_tank_suspension_type
+					touhou_fit_suspension_evil_armor_0
 				}
 			}
 			armor_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_armor_type
-					touhou_tank_armor_type
+					touhou_fit_armor_evil_armor_0
 				}
 			}
 			engine_type_slot = {
 				required = yes
 				allowed_module_categories = {
-					tank_engine_type
-					touhou_tank_engine_type
+					touhou_fit_engine_evil_armor_0
 				}
 			}
 			special_type_slot_1 = {
