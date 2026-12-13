@@ -1,6 +1,10 @@
 
 tools/*
 !tools/hoi4_script.cjs
+!tools/filter_native_production.cjs
+!tools/check_production_filter.cjs
+!tools/audit_vanilla_overrides.cjs
+!tools/makai_runtime_fixes.cjs
 !tools/focus_tree.cjs
 !tools/focus_tree_editor.cjs
 !tools/focus_tree.test.cjs
@@ -12,3 +16,17 @@ tools/*
 !tools/check_debug_unification.cjs
 !tools/author_equipment_focus.cjs
 !tools/check_equipment_focus.cjs
+!tools/designer_balance.cjs
+!tools/check_designer_balance.cjs
+!tools/touhou_module_concepts.cjs
+!tools/optional_designer_modules.cjs
+!tools/aircraft_module_isolation.cjs
+!tools/armor_module_isolation.cjs
+!tools/migrate_special_projects.cjs
+!tools/aircraft_validation.cjs
+!tools/module_icon_art.cjs
+!tools/module_icon_catalog.cjs
+!tools/validate_optional_module_icons.cjs
+!tools/check_special_projects.cjs
+!tools/migrate_puppet_missile.cjs
+!tools/military_migration_baseline.json

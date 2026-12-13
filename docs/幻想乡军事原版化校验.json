@@ -1,7 +1,7 @@
 {
-  "checkedFiles": 309,
+  "checkedFiles": 329,
   "retainedOriginalModels": 143,
-  "totalModels": 262,
+  "totalModels": 260,
   "numericChecks": 2108,
   "armor": {
     "numericChecks": 744,
@@ -26,6 +26,32 @@
   },
   "aircraft": {
     "numericChecks": 675,
+    "balanceChanges": [
+      {
+        "id": "touhou_demonforce_fighter_equipment_0",
+        "key": "air_attack",
+        "from": 54,
+        "to": 24
+      },
+      {
+        "id": "touhou_demonforce_fighter_equipment_0",
+        "key": "air_defence",
+        "from": 20,
+        "to": 12
+      },
+      {
+        "id": "touhou_demonforce_fighter_equipment_1",
+        "key": "air_attack",
+        "from": 60,
+        "to": 38
+      },
+      {
+        "id": "touhou_demonforce_fighter_equipment_1",
+        "key": "air_defence",
+        "from": 30,
+        "to": 19
+      }
+    ],
     "airframes": 46,
     "generatedRoleTypes": 95,
     "retiredFinishedModels": 42,
@@ -49,7 +75,7 @@
     }
   },
   "countryUnlocks": {
-    "nativeUnlockListsChecked": 1104,
+    "nativeUnlockListsChecked": 1106,
     "registeredModels": 53,
     "finishedDesigns": 49,
     "projectGatedModularHulls": 3
@@ -59,8 +85,8 @@
     "sourceFileOverrides": 0
   },
   "nativeEquipmentProtection": {
-    "definitionOverrides": 50,
-    "approvedProductionFilterFiles": 12,
+    "definitionOverrides": 48,
+    "approvedProductionFilterFiles": 11,
     "unexpectedDefinitionOverrides": 0,
     "localisationOverrides": 0,
     "iconOverrides": 0
@@ -110,9 +136,9 @@
     "nativeSpriteOverrides": 0
   },
   "categoryIcons": {
-    "categories": 39,
-    "tank": 15,
-    "aircraft": 24
+    "categories": 145,
+    "tank": 67,
+    "aircraft": 78
   },
   "optionalModules": {
     "tankModules": 84,

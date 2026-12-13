@@ -1,2 +1,19 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Designer outputs are regenerated with LF and verified byte-for-byte against the migration manifest.
+common/special_projects/projects/touhou_projects.txt text eol=lf
+common/units/equipment/modules/touhou_aircraft_modules.txt text eol=lf
+common/units/equipment/modules/touhou_tank_modules.txt text eol=lf
+common/units/equipment/touhou_plane_airframes.txt text eol=lf
+common/units/equipment/touhou_tank_chassis.txt text eol=lf
+common/units/equipment/zz_touhou_tank_role_adjustments.txt text eol=lf
+common/units/equipment/zz_touhou_trump_card.txt text eol=lf
+interface/zz_touhou_module_categories.gfx text eol=lf
+localisation/simp_chinese/touhou_aircraft_designer_l_simp_chinese.yml text eol=lf
+localisation/simp_chinese/touhou_tank_designer_l_simp_chinese.yml text eol=lf
+docs/特殊配件与副武器目录.txt text eol=lf
+docs/特殊配件与副武器设计清单.json text eol=lf
+docs/装甲模块化迁移清单.json text eol=lf
+docs/飞机模块化迁移清单.json text eol=lf
+docs/幻想乡军事原版化迁移清单.json text eol=lf

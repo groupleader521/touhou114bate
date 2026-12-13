@@ -1,0 +1,26 @@
+# The 1.20 background manager falls back to the last unweighted base entry.
+# Keep player selections stable by retaining all 24 existing texture names.
+load_1 = {}
+load_2 = {}
+load_3 = {}
+load_4 = {}
+load_5 = {}
+load_6 = {}
+load_7 = {}
+load_8 = {}
+load_9 = {}
+load_touhou_10 = {}
+load_touhou_11 = {}
+load_touhou_12 = {}
+load_touhou_13 = {}
+load_touhou_bba = {}
+load_touhou_dod = {}
+load_touhou_lar = {}
+load_touhou_mtg = {}
+load_touhou_mtg_2 = {}
+load_touhou_nsb = {}
+load_touhou_nsb2 = {}
+load_touhou_tfv = {}
+load_touhou_tiger = {}
+load_touhou_wtt = {}
+load_touhou_botb = {}

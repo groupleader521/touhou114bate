@@ -1,7 +1,41 @@
 {
+  "supply": {
+    "native": 727,
+    "custom": [
+      13417,
+      13419,
+      13428,
+      13433,
+      13441,
+      13449,
+      13455,
+      13456,
+      13463,
+      13476,
+      13483,
+      13484,
+      13494,
+      13512,
+      13518,
+      13525,
+      13540,
+      13546,
+      13551
+    ],
+    "total": 746
+  },
+  "backgrounds": {
+    "artworks": 24,
+    "independent": 15,
+    "defaultBackground": "load_touhou_botb",
+    "thumbnail": [
+      192,
+      144
+    ]
+  },
   "nativeCombatTacticsSourceOverrides": 0,
   "nativeTechnologySourceOverrides": 0,
-  "remainingTextSourceOverrides": 25,
+  "remainingTextSourceOverrides": 24,
   "generatedSourceOverrides": [
     "common/script_enums.txt",
     "common/scripted_effects/INS_scripted_effects.txt",
@@ -9,7 +43,6 @@
     "common/units/equipment/anti_air.txt",
     "common/units/equipment/anti_tank.txt",
     "common/units/equipment/artillery.txt",
-    "common/units/equipment/convoys.txt",
     "common/units/equipment/helicopter.txt",
     "common/units/equipment/infantry.txt",
     "common/units/equipment/mechanized.txt",
@@ -24,6 +57,11 @@
       "file": "common/bookmarks/the_gathering_storm.txt",
       "identical": false,
       "reason": "幻想乡开局书签和默认国家。"
+    },
+    {
+      "file": "common/frontend/backgrounds/base_backgrounds.txt",
+      "identical": false,
+      "reason": "保留 24 张幻想乡背景。未勾选时显示原主题，避免已启用的 DLC 抢占默认背景。"
     },
     {
       "file": "common/script_enums.txt",
@@ -53,11 +91,6 @@
     {
       "file": "common/units/equipment/artillery.txt",
       "identical": false,
-      "reason": "已逐字校验：仅增加有可用幻想乡替代型号时的生产过滤，其余内容与当前原版一致。"
-    },
-    {
-      "file": "common/units/equipment/convoys.txt",
-      "identical": true,
       "reason": "已逐字校验：仅增加有可用幻想乡替代型号时的生产过滤，其余内容与当前原版一致。"
     },
     {
@@ -101,54 +134,94 @@
       "reason": "已逐字与结构校验：仅增加缺失事件目标或重复宣战保护，其余原版内容保持。"
     },
     {
+      "file": "gfx/loadingscreens/load_1_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
       "file": "gfx/loadingscreens/load_1.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
+      "file": "gfx/loadingscreens/load_2_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "gfx/loadingscreens/load_2.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
+      "file": "gfx/loadingscreens/load_3_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "gfx/loadingscreens/load_3.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
+      "file": "gfx/loadingscreens/load_4_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "gfx/loadingscreens/load_4.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
+      "file": "gfx/loadingscreens/load_5_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "gfx/loadingscreens/load_5.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
+      "file": "gfx/loadingscreens/load_6_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "gfx/loadingscreens/load_6.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
+      "file": "gfx/loadingscreens/load_7_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "gfx/loadingscreens/load_7.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
+      "file": "gfx/loadingscreens/load_8_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "gfx/loadingscreens/load_8.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
+    },
+    {
+      "file": "gfx/loadingscreens/load_9_small.dds",
+      "identical": false,
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "gfx/loadingscreens/load_9.dds",
       "identical": false,
-      "reason": "既有加载画面；descriptor.mod 明确替换此目录。"
-    },
-    {
-      "file": "interface/frontendmainviewbg.gfx",
-      "identical": false,
-      "reason": "既有主菜单主题。"
+      "reason": "沿用原版背景槽位，配套替换幻想乡大图和预览图。"
     },
     {
       "file": "localisation/english/loading_tips_l_english.yml",
@@ -222,5 +295,5 @@
     }
   ],
   "errors": [],
-  "limitation": "File-path inventory; independent sprites/localization may intentionally customize Touhou presentation. No game UI execution."
+  "limitation": "Static path and content checks. Gameplay and UI results are recorded separately."
 }

@@ -333,9 +333,6 @@ equipments = {
 		}
 		lend_lease_cost = 14
 		manpower = 2
-		scaled_by_reliability = {
-			max_strength = 0.5
-		}
 		abbreviation = "hv3"
 		visual_level = 2
 		module_add_stats_multiplier = {
@@ -460,9 +457,6 @@ equipments = {
 		}
 		lend_lease_cost = 13
 		manpower = 2
-		scaled_by_reliability = {
-			max_strength = 0.5
-		}
 		abbreviation = "mbt0"
 		visual_level = 0
 		module_add_stats_multiplier = {
@@ -582,9 +576,6 @@ equipments = {
 		}
 		lend_lease_cost = 12
 		manpower = 2
-		scaled_by_reliability = {
-			max_strength = 0.5
-		}
 		abbreviation = "mt3"
 		visual_level = 2
 		module_add_stats_multiplier = {
@@ -708,9 +699,6 @@ equipments = {
 		}
 		lend_lease_cost = 10
 		manpower = 2
-		scaled_by_reliability = {
-			max_strength = 0.5
-		}
 		abbreviation = "lt3"
 		visual_level = 2
 		module_add_stats_multiplier = {
@@ -830,9 +818,6 @@ equipments = {
 		}
 		lend_lease_cost = 12
 		manpower = 2
-		scaled_by_reliability = {
-			max_strength = 0.5
-		}
 		abbreviation = "mt3"
 		visual_level = 2
 		module_add_stats_multiplier = {
